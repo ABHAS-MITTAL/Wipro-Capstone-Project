@@ -1,0 +1,1474 @@
+[2025-08-30 10:25:58] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-08-30 10:26:01] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-08-30 10:26:03] INFO  tests.RegistrationLogin - Step 3: Selecting gender: Male
+[2025-08-30 10:26:03] INFO  tests.RegistrationLogin - Step 4: Entering First Name: John
+[2025-08-30 10:26:03] INFO  tests.RegistrationLogin - Step 5: Entering Last Name: Doe
+[2025-08-30 10:26:03] INFO  tests.RegistrationLogin - Step 6: Entering Email: john.doe12@gmail.com
+[2025-08-30 10:26:03] INFO  tests.RegistrationLogin - Step 7: Entering Company: AcmeCorp
+[2025-08-30 10:26:04] INFO  tests.RegistrationLogin - Step 8: Setting Newsletter Subscription: Yes
+[2025-08-30 10:26:04] INFO  tests.RegistrationLogin - Step 9: Entering Password
+[2025-08-30 10:26:04] INFO  tests.RegistrationLogin - Step 10: Confirming Password
+[2025-08-30 10:26:04] INFO  tests.RegistrationLogin - Step 11: Clicking Register Button
+[2025-08-30 10:26:05] INFO  tests.RegistrationLogin - Step 12: Validating Registration Success Message
+[2025-08-30 10:26:05] INFO  tests.RegistrationLogin - Step 13:  Registration completed successfully for: john.doe12@gmail.com
+[2025-08-30 10:26:05] INFO  tests.RegistrationLogin - Step 14: Closing Browser
+[2025-08-30 10:26:06] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-08-30 10:26:08] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-08-30 10:26:09] INFO  tests.RegistrationLogin - Step 3: Selecting gender: Female
+[2025-08-30 10:26:09] INFO  tests.RegistrationLogin - Step 4: Entering First Name: Jane
+[2025-08-30 10:26:09] INFO  tests.RegistrationLogin - Step 5: Entering Last Name: Smith
+[2025-08-30 10:26:10] INFO  tests.RegistrationLogin - Step 6: Entering Email: jane.smith12@gmail.com
+[2025-08-30 10:26:10] INFO  tests.RegistrationLogin - Step 7: Entering Company: WidgetInc
+[2025-08-30 10:26:10] INFO  tests.RegistrationLogin - Step 8: Setting Newsletter Subscription: No
+[2025-08-30 10:26:10] INFO  tests.RegistrationLogin - Step 9: Entering Password
+[2025-08-30 10:26:10] INFO  tests.RegistrationLogin - Step 10: Confirming Password
+[2025-08-30 10:26:10] INFO  tests.RegistrationLogin - Step 11: Clicking Register Button
+[2025-08-30 10:26:12] INFO  tests.RegistrationLogin - Step 12: Validating Registration Success Message
+[2025-08-30 10:26:12] INFO  tests.RegistrationLogin - Step 13:  Registration completed successfully for: jane.smith12@gmail.com
+[2025-08-30 10:26:12] INFO  tests.RegistrationLogin - Step 14: Closing Browser
+[2025-08-30 10:26:13] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-08-30 10:26:15] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-08-30 10:26:19] INFO  tests.RegistrationLogin - Step 3: Selecting gender: Male
+[2025-08-30 10:26:19] INFO  tests.RegistrationLogin - Step 4: Entering First Name: Raj
+[2025-08-30 10:26:20] INFO  tests.RegistrationLogin - Step 5: Entering Last Name: Kumar
+[2025-08-30 10:26:20] INFO  tests.RegistrationLogin - Step 6: Entering Email: raj.kumar13@gmail.com
+[2025-08-30 10:26:20] INFO  tests.RegistrationLogin - Step 7: Entering Company: Infosys
+[2025-08-30 10:26:20] INFO  tests.RegistrationLogin - Step 8: Setting Newsletter Subscription: Yes
+[2025-08-30 10:26:20] INFO  tests.RegistrationLogin - Step 9: Entering Password
+[2025-08-30 10:26:20] INFO  tests.RegistrationLogin - Step 10: Confirming Password
+[2025-08-30 10:26:20] INFO  tests.RegistrationLogin - Step 11: Clicking Register Button
+[2025-08-30 10:26:22] INFO  tests.RegistrationLogin - Step 12: Validating Registration Success Message
+[2025-08-30 10:26:22] INFO  tests.RegistrationLogin - Step 13:  Registration completed successfully for: raj.kumar13@gmail.com
+[2025-08-30 10:26:22] INFO  tests.RegistrationLogin - Step 14: Closing Browser
+[2025-08-30 10:26:23] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-08-30 10:26:24] INFO  tests.RegistrationLogin - Step 2: Navigating to Login Page
+[2025-08-30 10:26:27] INFO  tests.RegistrationLogin - Step 3: Entering Email: john.doe12@gmail.com
+[2025-08-30 10:26:27] INFO  tests.RegistrationLogin - Step 4: Entering Password
+[2025-08-30 10:26:27] INFO  tests.RegistrationLogin - Step 5: Clicking Login Button
+[2025-08-30 10:26:32] INFO  tests.RegistrationLogin - Step 6: Validating Login Success
+[2025-08-30 10:26:32] INFO  tests.RegistrationLogin - Step 7:  Login successful for user: john.doe12@gmail.com
+[2025-08-30 10:26:32] INFO  tests.RegistrationLogin - Step 8: Closing Browser
+[2025-08-30 10:26:33] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-08-30 10:26:35] INFO  tests.RegistrationLogin - Step 2: Navigating to Login Page
+[2025-08-30 10:26:36] INFO  tests.RegistrationLogin - Step 3: Entering Email: jane.smith12@gmail.com
+[2025-08-30 10:26:37] INFO  tests.RegistrationLogin - Step 4: Entering Password
+[2025-08-30 10:26:37] INFO  tests.RegistrationLogin - Step 5: Clicking Login Button
+[2025-08-30 10:26:39] INFO  tests.RegistrationLogin - Step 6: Validating Login Success
+[2025-08-30 10:26:39] INFO  tests.RegistrationLogin - Step 7:  Login successful for user: jane.smith12@gmail.com
+[2025-08-30 10:26:39] INFO  tests.RegistrationLogin - Step 8: Closing Browser
+[2025-08-30 10:26:40] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-08-30 10:26:42] INFO  tests.RegistrationLogin - Step 2: Navigating to Login Page
+[2025-08-30 10:26:43] INFO  tests.RegistrationLogin - Step 3: Entering Email: raj.kumar13@gmail.com
+[2025-08-30 10:26:43] INFO  tests.RegistrationLogin - Step 4: Entering Password
+[2025-08-30 10:26:44] INFO  tests.RegistrationLogin - Step 5: Clicking Login Button
+[2025-08-30 10:26:45] INFO  tests.RegistrationLogin - Step 6: Validating Login Success
+[2025-08-30 10:26:45] INFO  tests.RegistrationLogin - Step 7:  Login successful for user: raj.kumar13@gmail.com
+[2025-08-30 10:26:45] INFO  tests.RegistrationLogin - Step 8: Closing Browser
+[2025-08-30 10:53:00] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-08-30 10:53:02] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-08-30 10:53:05] INFO  tests.RegistrationLogin - Step 3: Selecting gender: Male
+[2025-08-30 10:53:05] INFO  tests.RegistrationLogin - Step 4: Entering First Name: John
+[2025-08-30 10:53:05] INFO  tests.RegistrationLogin - Step 5: Entering Last Name: Doe
+[2025-08-30 10:53:05] INFO  tests.RegistrationLogin - Step 6: Entering Email: john.doe12@gmail.com
+[2025-08-30 10:53:05] INFO  tests.RegistrationLogin - Step 7: Entering Company: AcmeCorp
+[2025-08-30 10:53:05] INFO  tests.RegistrationLogin - Step 8: Setting Newsletter Subscription: Yes
+[2025-08-30 10:53:05] INFO  tests.RegistrationLogin - Step 9: Entering Password
+[2025-08-30 10:53:05] INFO  tests.RegistrationLogin - Step 10: Confirming Password
+[2025-08-30 10:53:05] INFO  tests.RegistrationLogin - Step 11: Clicking Register Button
+[2025-08-30 10:53:06] INFO  tests.RegistrationLogin - Step 12: Validating Registration Success Message
+[2025-08-30 10:53:17] INFO  tests.RegistrationLogin - Step 13: Closing Browser
+[2025-08-30 10:53:17] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-08-30 10:53:19] INFO  tests.RegistrationLogin - Step 2: Navigating to Login Page
+[2025-08-30 10:53:20] INFO  tests.RegistrationLogin - Step 3: Entering Email: john.doe12@gmail.com
+[2025-08-30 10:53:20] INFO  tests.RegistrationLogin - Step 4: Entering Password
+[2025-08-30 10:53:20] INFO  tests.RegistrationLogin - Step 5: Clicking Login Button
+[2025-08-30 10:53:22] INFO  tests.RegistrationLogin - Step 6: Validating Login Success
+[2025-08-30 10:53:22] INFO  tests.RegistrationLogin - Step 7:  Login successful for user: john.doe12@gmail.com
+[2025-08-30 10:53:22] INFO  tests.RegistrationLogin - Step 8: Closing Browser
+[2025-08-30 10:55:01] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-08-30 10:55:04] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-08-30 10:55:06] INFO  tests.RegistrationLogin - Step 3: Selecting gender: Male
+[2025-08-30 10:55:06] INFO  tests.RegistrationLogin - Step 4: Entering First Name: John
+[2025-08-30 10:55:06] INFO  tests.RegistrationLogin - Step 5: Entering Last Name: Doe
+[2025-08-30 10:55:06] INFO  tests.RegistrationLogin - Step 6: Entering Email: john12@gmail.com
+[2025-08-30 10:55:07] INFO  tests.RegistrationLogin - Step 7: Entering Company: AcmeCorp
+[2025-08-30 10:55:07] INFO  tests.RegistrationLogin - Step 8: Setting Newsletter Subscription: Yes
+[2025-08-30 10:55:07] INFO  tests.RegistrationLogin - Step 9: Entering Password
+[2025-08-30 10:55:07] INFO  tests.RegistrationLogin - Step 10: Confirming Password
+[2025-08-30 10:55:07] INFO  tests.RegistrationLogin - Step 11: Clicking Register Button
+[2025-08-30 10:55:09] INFO  tests.RegistrationLogin - Step 12: Validating Registration Success Message
+[2025-08-30 10:55:09] INFO  tests.RegistrationLogin - Step 13:  Registration completed successfully for: john12@gmail.com
+[2025-08-30 10:55:09] INFO  tests.RegistrationLogin - Step 14: Closing Browser
+[2025-08-30 10:55:10] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-08-30 10:55:11] INFO  tests.RegistrationLogin - Step 2: Navigating to Login Page
+[2025-08-30 10:55:12] INFO  tests.RegistrationLogin - Step 3: Entering Email: john12@gmail.com
+[2025-08-30 10:55:13] INFO  tests.RegistrationLogin - Step 4: Entering Password
+[2025-08-30 10:55:13] INFO  tests.RegistrationLogin - Step 5: Clicking Login Button
+[2025-08-30 10:55:17] INFO  tests.RegistrationLogin - Step 6: Validating Login Success
+[2025-08-30 10:55:17] INFO  tests.RegistrationLogin - Step 7:  Login successful for user: john12@gmail.com
+[2025-08-30 10:55:17] INFO  tests.RegistrationLogin - Step 8: Closing Browser
+[2025-09-04 14:40:17] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 14:41:25] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 14:41:33] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-09-04 14:41:34] INFO  tests.RegistrationLogin - Step 3: Selecting gender: Male
+[2025-09-04 14:41:35] INFO  tests.RegistrationLogin - Step 4: Entering First Name: John
+[2025-09-04 14:41:35] INFO  tests.RegistrationLogin - Step 5: Entering Last Name: Doe
+[2025-09-04 14:41:35] INFO  tests.RegistrationLogin - Step 6: Entering Email: john12@gmail.com
+[2025-09-04 14:41:36] INFO  tests.RegistrationLogin - Step 7: Entering Company: AcmeCorp
+[2025-09-04 14:41:36] INFO  tests.RegistrationLogin - Step 8: Setting Newsletter Subscription: Yes
+[2025-09-04 14:41:36] INFO  tests.RegistrationLogin - Step 9: Entering Password
+[2025-09-04 14:41:36] INFO  tests.RegistrationLogin - Step 10: Confirming Password
+[2025-09-04 14:41:36] INFO  tests.RegistrationLogin - Step 11: Clicking Register Button
+[2025-09-04 14:41:37] INFO  tests.RegistrationLogin - Step 12: Validating Registration Success Message
+[2025-09-04 14:41:37] INFO  tests.RegistrationLogin - Step 13:  Registration completed successfully for: john12@gmail.com
+[2025-09-04 14:41:37] INFO  tests.RegistrationLogin - Step 14: Closing Browser
+[2025-09-04 14:41:38] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 14:41:40] INFO  tests.RegistrationLogin - Step 2: Navigating to Login Page
+[2025-09-04 14:41:42] INFO  tests.RegistrationLogin - Step 3: Entering Email: john12@gmail.com
+[2025-09-04 14:41:42] INFO  tests.RegistrationLogin - Step 4: Entering Password
+[2025-09-04 14:41:42] INFO  tests.RegistrationLogin - Step 5: Clicking Login Button
+[2025-09-04 14:41:45] INFO  tests.RegistrationLogin - Step 6: Validating Login Success
+[2025-09-04 14:41:45] INFO  tests.RegistrationLogin - Step 7:  Login successful for user: john12@gmail.com
+[2025-09-04 14:41:45] INFO  tests.RegistrationLogin - Step 8: Closing Browser
+[2025-09-04 14:43:38] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 14:43:42] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-09-04 14:43:44] INFO  tests.RegistrationLogin - Step 3: Selecting gender: Male
+[2025-09-04 14:43:45] INFO  tests.RegistrationLogin - Step 4: Entering First Name: John
+[2025-09-04 14:43:45] INFO  tests.RegistrationLogin - Step 5: Entering Last Name: Doe
+[2025-09-04 14:43:45] INFO  tests.RegistrationLogin - Step 6: Entering Email: john12@gmail.com
+[2025-09-04 14:43:45] INFO  tests.RegistrationLogin - Step 7: Entering Company: AcmeCorp
+[2025-09-04 14:43:45] INFO  tests.RegistrationLogin - Step 8: Setting Newsletter Subscription: Yes
+[2025-09-04 14:43:45] INFO  tests.RegistrationLogin - Step 9: Entering Password
+[2025-09-04 14:43:46] INFO  tests.RegistrationLogin - Step 10: Confirming Password
+[2025-09-04 14:43:46] INFO  tests.RegistrationLogin - Step 11: Clicking Register Button
+[2025-09-04 14:43:46] INFO  tests.RegistrationLogin - Step 12: Validating Registration Success Message
+[2025-09-04 14:43:57] INFO  tests.RegistrationLogin - Step 13: Closing Browser
+[2025-09-04 14:43:59] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 14:44:01] INFO  tests.RegistrationLogin - Step 2: Navigating to Login Page
+[2025-09-04 14:44:03] INFO  tests.RegistrationLogin - Step 3: Entering Email: john12@gmail.com
+[2025-09-04 14:44:04] INFO  tests.RegistrationLogin - Step 4: Entering Password
+[2025-09-04 14:44:04] INFO  tests.RegistrationLogin - Step 5: Clicking Login Button
+[2025-09-04 14:44:06] INFO  tests.RegistrationLogin - Step 6: Validating Login Success
+[2025-09-04 14:44:06] INFO  tests.RegistrationLogin - Step 7:  Login successful for user: john12@gmail.com
+[2025-09-04 14:44:06] INFO  tests.RegistrationLogin - Step 8: Closing Browser
+[2025-09-04 14:44:08] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 14:44:11] INFO  tests.RegistrationLogin - Step 2: Navigating to Homepage
+[2025-09-04 14:44:14] INFO  tests.RegistrationLogin - Step 3: Clicking on Computers
+[2025-09-04 14:44:16] INFO  tests.RegistrationLogin - Step 4: Clicking on Desktops
+[2025-09-04 14:44:18] INFO  tests.RegistrationLogin - Step 5: Clicking on 'Build your own computer'
+[2025-09-04 14:44:20] INFO  tests.RegistrationLogin - Step 6: Selecting Processor
+[2025-09-04 14:44:21] INFO  tests.RegistrationLogin - Step 7: Selecting RAM
+[2025-09-04 14:44:21] INFO  tests.RegistrationLogin - Step 8: Selecting HDD
+[2025-09-04 14:44:21] INFO  tests.RegistrationLogin - Step 9: Selecting OS
+[2025-09-04 14:44:21] INFO  tests.RegistrationLogin - Step 10: Selecting Software
+[2025-09-04 14:44:21] INFO  tests.RegistrationLogin - Step 11: Clicking Add to Cart
+[2025-09-04 14:44:22] INFO  tests.RegistrationLogin - Step 12: Closing Browser
+[2025-09-04 14:44:23] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 14:44:26] INFO  tests.RegistrationLogin - Step 2: Navigating to Homepage
+[2025-09-04 14:44:29] INFO  tests.RegistrationLogin - Step 3: Clicking on Electronics
+[2025-09-04 14:44:31] INFO  tests.RegistrationLogin - Step 4: Clicking on 'Cell phones' subcategory
+[2025-09-04 14:44:33] INFO  tests.RegistrationLogin - Step 5: Clicking on 'HTC One Mini Blue'
+[2025-09-04 14:44:35] INFO  tests.RegistrationLogin - Step 6: Clicking Add to Cart
+[2025-09-04 14:44:35] INFO  tests.RegistrationLogin - Step 7: Validating Add to Cart confirmation
+[2025-09-04 14:44:36] INFO  tests.RegistrationLogin - Step 8: Closing Browser
+[2025-09-04 14:44:37] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 14:44:39] INFO  tests.RegistrationLogin - Step 2: Navigating to Homepage
+[2025-09-04 14:44:43] INFO  tests.RegistrationLogin - Step 3: Clicking on Apparel
+[2025-09-04 14:44:45] INFO  tests.RegistrationLogin - Step 4: Clicking on 'Shoes' subcategory
+[2025-09-04 14:44:47] INFO  tests.RegistrationLogin - Step 5: Clicking on 'adidas Consortium Campus 80s Running Shoes'
+[2025-09-04 14:44:50] INFO  tests.RegistrationLogin - Step 6: Selecting required option (Size)
+[2025-09-04 14:44:50] INFO  tests.RegistrationLogin - Step 7: Clicking Add to Cart
+[2025-09-04 14:44:51] INFO  tests.RegistrationLogin - Step 8: Validating Add to Cart confirmation
+[2025-09-04 14:44:51] INFO  tests.RegistrationLogin - Step 9: Closing Browser
+[2025-09-04 14:44:52] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 14:44:55] INFO  tests.RegistrationLogin - Step 2: Navigating to Homepage
+[2025-09-04 14:44:58] INFO  tests.RegistrationLogin - Step 3: Clicking on Digital downloads
+[2025-09-04 14:45:00] INFO  tests.RegistrationLogin - Step 4: Clicking on first product
+[2025-09-04 14:45:02] INFO  tests.RegistrationLogin - Step 5: Clicking Add to Cart
+[2025-09-04 14:45:03] INFO  tests.RegistrationLogin - Step 6: Closing Browser
+[2025-09-04 14:45:05] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 14:45:08] INFO  tests.RegistrationLogin - Step 2: Navigating to Homepage
+[2025-09-04 14:45:13] INFO  tests.RegistrationLogin - Step 3: Clicking on Books
+[2025-09-04 14:45:15] INFO  tests.RegistrationLogin - Step 4: Clicking on first product
+[2025-09-04 14:45:16] INFO  tests.RegistrationLogin - Step 5: Clicking Add to Cart
+[2025-09-04 14:45:17] INFO  tests.RegistrationLogin - Step 6: Closing Browser
+[2025-09-04 14:45:19] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 14:45:22] INFO  tests.RegistrationLogin - Step 2: Navigating to Homepage
+[2025-09-04 14:45:24] INFO  tests.RegistrationLogin - Step 3: Clicking on Jewelry category
+[2025-09-04 14:45:26] INFO  tests.RegistrationLogin - Step 4: Clicking on 'Elegant Gemstone Necklace (rental)' product
+[2025-09-04 14:45:28] INFO  tests.RegistrationLogin - Step 5: Opening rental Start Date picker
+[2025-09-04 14:45:28] INFO  tests.RegistrationLogin - Step 6: Selecting start date from calendar (e.g., day '5')
+[2025-09-04 14:45:29] INFO  tests.RegistrationLogin - Step 7: Opening rental End Date picker
+[2025-09-04 14:45:29] INFO  tests.RegistrationLogin - Step 8: Selecting end date from calendar (e.g., day '10')
+[2025-09-04 14:45:29] INFO  tests.RegistrationLogin - Step 9: Clicking Rent (Add to Cart) button
+[2025-09-04 14:45:30] INFO  tests.RegistrationLogin - Step 10: Validating that product was added to the cart
+[2025-09-04 14:45:30] INFO  tests.RegistrationLogin - Step 11: Closing Browser
+[2025-09-04 14:45:32] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 14:45:35] INFO  tests.RegistrationLogin - Step 2: Navigating to Homepage
+[2025-09-04 14:45:37] INFO  tests.RegistrationLogin - Step 3: Clicking on Gift Cards category
+[2025-09-04 14:45:41] INFO  tests.RegistrationLogin - Step 4: Clicking on '$25 Virtual Gift Card'
+[2025-09-04 14:45:44] INFO  tests.RegistrationLogin - Step 5: Entering required Recipient's Name
+[2025-09-04 14:45:44] INFO  tests.RegistrationLogin - Step 6: Entering required Recipient's Email
+[2025-09-04 14:45:45] INFO  tests.RegistrationLogin - Step 7: Entering required Sender's Name
+[2025-09-04 14:45:45] INFO  tests.RegistrationLogin - Step 8: Entering required Sender's Email
+[2025-09-04 14:45:45] INFO  tests.RegistrationLogin - Step 9: Entering optional Message
+[2025-09-04 14:45:45] INFO  tests.RegistrationLogin - Step 10: Clicking Add to Cart
+[2025-09-04 14:45:46] INFO  tests.RegistrationLogin - Step 11: Validating Add to Cart confirmation
+[2025-09-04 14:45:46] INFO  tests.RegistrationLogin - Step 12: Closing Browser
+[2025-09-04 15:10:41] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 15:10:44] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-09-04 15:10:46] INFO  tests.RegistrationLogin - Step 3: Selecting gender: Male
+[2025-09-04 15:10:46] INFO  tests.RegistrationLogin - Step 4: Entering First Name: John
+[2025-09-04 15:10:46] INFO  tests.RegistrationLogin - Step 5: Entering Last Name: Doe
+[2025-09-04 15:10:46] INFO  tests.RegistrationLogin - Step 6: Entering Email: john12@gmail.com
+[2025-09-04 15:10:46] INFO  tests.RegistrationLogin - Step 7: Entering Company: AcmeCorp
+[2025-09-04 15:10:46] INFO  tests.RegistrationLogin - Step 8: Setting Newsletter Subscription: Yes
+[2025-09-04 15:10:46] INFO  tests.RegistrationLogin - Step 9: Entering Password
+[2025-09-04 15:10:46] INFO  tests.RegistrationLogin - Step 10: Confirming Password
+[2025-09-04 15:10:46] INFO  tests.RegistrationLogin - Step 11: Clicking Register Button
+[2025-09-04 15:10:47] INFO  tests.RegistrationLogin - Step 12: Validating Registration Success Message
+[2025-09-04 15:10:57] INFO  tests.RegistrationLogin - Step 13: Closing Browser
+[2025-09-04 15:10:58] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 15:10:59] INFO  tests.RegistrationLogin - Step 2: Navigating to Login Page
+[2025-09-04 15:11:00] INFO  tests.RegistrationLogin - Step 3: Entering Email: john12@gmail.com
+[2025-09-04 15:11:00] INFO  tests.RegistrationLogin - Step 4: Entering Password
+[2025-09-04 15:11:01] INFO  tests.RegistrationLogin - Step 5: Clicking Login Button
+[2025-09-04 15:11:01] INFO  tests.RegistrationLogin - Step 6: Validating Login Success
+[2025-09-04 15:11:02] INFO  tests.RegistrationLogin - Step 7:  Login successful for user: john12@gmail.com
+[2025-09-04 15:11:02] INFO  tests.RegistrationLogin - Step 8: Closing Browser
+[2025-09-04 15:11:03] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 15:11:04] INFO  tests.RegistrationLogin - Step 2: Navigating to Homepage
+[2025-09-04 15:11:05] INFO  tests.RegistrationLogin - Step 3: Clicking on Computers
+[2025-09-04 15:11:07] INFO  tests.RegistrationLogin - Step 4: Clicking on Desktops
+[2025-09-04 15:11:09] INFO  tests.RegistrationLogin - Step 5: Clicking on 'Build your own computer'
+[2025-09-04 15:11:10] INFO  tests.RegistrationLogin - Step 6: Selecting Processor
+[2025-09-04 15:11:11] INFO  tests.RegistrationLogin - Step 7: Selecting RAM
+[2025-09-04 15:11:11] INFO  tests.RegistrationLogin - Step 8: Selecting HDD
+[2025-09-04 15:11:11] INFO  tests.RegistrationLogin - Step 9: Selecting OS
+[2025-09-04 15:11:12] INFO  tests.RegistrationLogin - Step 10: Closing Browser
+[2025-09-04 15:11:13] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 15:11:14] INFO  tests.RegistrationLogin - Step 2: Navigating to Homepage
+[2025-09-04 15:11:16] INFO  tests.RegistrationLogin - Step 3: Clicking on Electronics
+[2025-09-04 15:11:17] INFO  tests.RegistrationLogin - Step 4: Clicking on 'Cell phones' subcategory
+[2025-09-04 15:11:20] INFO  tests.RegistrationLogin - Step 5: Clicking on 'HTC One Mini Blue'
+[2025-09-04 15:11:21] INFO  tests.RegistrationLogin - Step 6: Clicking Add to Cart
+[2025-09-04 15:11:21] INFO  tests.RegistrationLogin - Step 7: Validating Add to Cart confirmation
+[2025-09-04 15:11:21] INFO  tests.RegistrationLogin - Step 8: Closing Browser
+[2025-09-04 15:11:22] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 15:11:23] INFO  tests.RegistrationLogin - Step 2: Navigating to Homepage
+[2025-09-04 15:11:25] INFO  tests.RegistrationLogin - Step 3: Clicking on Apparel
+[2025-09-04 15:11:26] INFO  tests.RegistrationLogin - Step 4: Clicking on 'Shoes' subcategory
+[2025-09-04 15:11:28] INFO  tests.RegistrationLogin - Step 5: Clicking on 'adidas Consortium Campus 80s Running Shoes'
+[2025-09-04 15:11:29] INFO  tests.RegistrationLogin - Step 6: Selecting required option (Size)
+[2025-09-04 15:11:29] INFO  tests.RegistrationLogin - Step 7: Clicking Add to Cart
+[2025-09-04 15:11:30] INFO  tests.RegistrationLogin - Step 8: Validating Add to Cart confirmation
+[2025-09-04 15:11:30] INFO  tests.RegistrationLogin - Step 9: Closing Browser
+[2025-09-04 15:11:31] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 15:11:32] INFO  tests.RegistrationLogin - Step 2: Navigating to Homepage
+[2025-09-04 15:11:32] INFO  tests.RegistrationLogin - Step 3: Clicking on Digital downloads
+[2025-09-04 15:11:34] INFO  tests.RegistrationLogin - Step 4: Clicking on first product
+[2025-09-04 15:11:35] INFO  tests.RegistrationLogin - Step 5: Clicking Add to Cart
+[2025-09-04 15:11:36] INFO  tests.RegistrationLogin - Step 6: Closing Browser
+[2025-09-04 15:11:36] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 15:11:37] INFO  tests.RegistrationLogin - Step 2: Navigating to Homepage
+[2025-09-04 15:11:39] INFO  tests.RegistrationLogin - Step 3: Clicking on Books
+[2025-09-04 15:11:41] INFO  tests.RegistrationLogin - Step 4: Clicking on first product
+[2025-09-04 15:11:42] INFO  tests.RegistrationLogin - Step 5: Clicking Add to Cart
+[2025-09-04 15:11:42] INFO  tests.RegistrationLogin - Step 6: Closing Browser
+[2025-09-04 15:11:43] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 15:11:44] INFO  tests.RegistrationLogin - Step 2: Navigating to Homepage
+[2025-09-04 15:11:46] INFO  tests.RegistrationLogin - Step 3: Clicking on Jewelry category
+[2025-09-04 15:11:48] INFO  tests.RegistrationLogin - Step 4: Clicking on 'Elegant Gemstone Necklace (rental)' product
+[2025-09-04 15:11:49] INFO  tests.RegistrationLogin - Step 5: Opening rental Start Date picker
+[2025-09-04 15:11:50] INFO  tests.RegistrationLogin - Step 6: Selecting start date from calendar (e.g., day '5')
+[2025-09-04 15:11:50] INFO  tests.RegistrationLogin - Step 7: Opening rental End Date picker
+[2025-09-04 15:11:50] INFO  tests.RegistrationLogin - Step 8: Selecting end date from calendar (e.g., day '10')
+[2025-09-04 15:11:50] INFO  tests.RegistrationLogin - Step 9: Clicking Rent (Add to Cart) button
+[2025-09-04 15:11:50] INFO  tests.RegistrationLogin - Step 10: Validating that product was added to the cart
+[2025-09-04 15:11:51] INFO  tests.RegistrationLogin - Step 11: Closing Browser
+[2025-09-04 15:11:52] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 15:11:53] INFO  tests.RegistrationLogin - Step 2: Navigating to Homepage
+[2025-09-04 15:11:55] INFO  tests.RegistrationLogin - Step 3: Clicking on Gift Cards category
+[2025-09-04 15:11:57] INFO  tests.RegistrationLogin - Step 4: Clicking on '$25 Virtual Gift Card'
+[2025-09-04 15:11:59] INFO  tests.RegistrationLogin - Step 5: Entering required Recipient's Name
+[2025-09-04 15:11:59] INFO  tests.RegistrationLogin - Step 6: Entering required Recipient's Email
+[2025-09-04 15:11:59] INFO  tests.RegistrationLogin - Step 7: Entering required Sender's Name
+[2025-09-04 15:11:59] INFO  tests.RegistrationLogin - Step 8: Entering required Sender's Email
+[2025-09-04 15:11:59] INFO  tests.RegistrationLogin - Step 9: Entering optional Message
+[2025-09-04 15:11:59] INFO  tests.RegistrationLogin - Step 10: Clicking Add to Cart
+[2025-09-04 15:11:59] INFO  tests.RegistrationLogin - Step 11: Validating Add to Cart confirmation
+[2025-09-04 15:12:00] INFO  tests.RegistrationLogin - Step 12: Closing Browser
+[2025-09-04 15:13:39] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 15:13:42] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-09-04 15:13:43] INFO  tests.RegistrationLogin - Step 3: Selecting gender: Male
+[2025-09-04 15:13:44] INFO  tests.RegistrationLogin - Step 4: Entering First Name: John
+[2025-09-04 15:13:44] INFO  tests.RegistrationLogin - Step 5: Entering Last Name: Doe
+[2025-09-04 15:13:44] INFO  tests.RegistrationLogin - Step 6: Entering Email: john12@gmail.com
+[2025-09-04 15:13:44] INFO  tests.RegistrationLogin - Step 7: Entering Company: AcmeCorp
+[2025-09-04 15:13:44] INFO  tests.RegistrationLogin - Step 8: Setting Newsletter Subscription: Yes
+[2025-09-04 15:13:44] INFO  tests.RegistrationLogin - Step 9: Entering Password
+[2025-09-04 15:13:44] INFO  tests.RegistrationLogin - Step 10: Confirming Password
+[2025-09-04 15:13:44] INFO  tests.RegistrationLogin - Step 11: Clicking Register Button
+[2025-09-04 15:13:45] INFO  tests.RegistrationLogin - Step 12: Validating Registration Success Message
+[2025-09-04 15:13:56] INFO  tests.RegistrationLogin - Step 13: Closing Browser
+[2025-09-04 15:13:56] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 15:13:58] INFO  tests.RegistrationLogin - Step 2: Navigating to Login Page
+[2025-09-04 15:13:59] INFO  tests.RegistrationLogin - Step 3: Entering Email: john12@gmail.com
+[2025-09-04 15:13:59] INFO  tests.RegistrationLogin - Step 4: Entering Password
+[2025-09-04 15:14:00] INFO  tests.RegistrationLogin - Step 5: Clicking Login Button
+[2025-09-04 15:14:02] INFO  tests.RegistrationLogin - Step 6: Validating Login Success
+[2025-09-04 15:14:02] INFO  tests.RegistrationLogin - Step 7:  Login successful for user: john12@gmail.com
+[2025-09-04 15:14:02] INFO  tests.RegistrationLogin - Step 8: Closing Browser
+[2025-09-04 15:14:03] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 15:14:04] INFO  tests.RegistrationLogin - Step 2: Navigating to Homepage
+[2025-09-04 15:14:05] INFO  tests.RegistrationLogin - Step 3: Clicking on Computers
+[2025-09-04 15:14:07] INFO  tests.RegistrationLogin - Step 4: Clicking on Desktops
+[2025-09-04 15:14:07] INFO  tests.RegistrationLogin - Step 5: Clicking on 'Build your own computer'
+[2025-09-04 15:14:09] INFO  tests.RegistrationLogin - Step 6: Selecting Processor
+[2025-09-04 15:14:09] INFO  tests.RegistrationLogin - Step 7: Selecting RAM
+[2025-09-04 15:14:09] INFO  tests.RegistrationLogin - Step 8: Selecting HDD
+[2025-09-04 15:14:09] INFO  tests.RegistrationLogin - Step 9: Selecting OS
+[2025-09-04 15:14:09] INFO  tests.RegistrationLogin - Step 10: Selecting Software
+[2025-09-04 15:14:09] INFO  tests.RegistrationLogin - Step 11: Clicking Add to Cart
+[2025-09-04 15:14:10] INFO  tests.RegistrationLogin - Step 12: Closing Browser
+[2025-09-04 15:14:11] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 15:14:12] INFO  tests.RegistrationLogin - Step 2: Navigating to Homepage
+[2025-09-04 15:14:14] INFO  tests.RegistrationLogin - Step 3: Clicking on Electronics
+[2025-09-04 15:14:15] INFO  tests.RegistrationLogin - Step 4: Clicking on 'Cell phones' subcategory
+[2025-09-04 15:14:15] INFO  tests.RegistrationLogin - Step 5: Clicking on 'HTC One Mini Blue'
+[2025-09-04 15:14:16] INFO  tests.RegistrationLogin - Step 6: Clicking Add to Cart
+[2025-09-04 15:14:16] INFO  tests.RegistrationLogin - Step 7: Validating Add to Cart confirmation
+[2025-09-04 15:14:17] INFO  tests.RegistrationLogin - Step 8: Closing Browser
+[2025-09-04 15:14:18] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 15:14:19] INFO  tests.RegistrationLogin - Step 2: Navigating to Homepage
+[2025-09-04 15:14:21] INFO  tests.RegistrationLogin - Step 3: Clicking on Apparel
+[2025-09-04 15:14:22] INFO  tests.RegistrationLogin - Step 4: Clicking on 'Shoes' subcategory
+[2025-09-04 15:14:23] INFO  tests.RegistrationLogin - Step 5: Clicking on 'adidas Consortium Campus 80s Running Shoes'
+[2025-09-04 15:14:24] INFO  tests.RegistrationLogin - Step 6: Selecting required option (Size)
+[2025-09-04 15:14:24] INFO  tests.RegistrationLogin - Step 7: Clicking Add to Cart
+[2025-09-04 15:14:24] INFO  tests.RegistrationLogin - Step 8: Validating Add to Cart confirmation
+[2025-09-04 15:14:25] INFO  tests.RegistrationLogin - Step 9: Closing Browser
+[2025-09-04 15:14:25] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 15:14:27] INFO  tests.RegistrationLogin - Step 2: Navigating to Homepage
+[2025-09-04 15:14:28] INFO  tests.RegistrationLogin - Step 3: Clicking on Digital downloads
+[2025-09-04 15:14:30] INFO  tests.RegistrationLogin - Step 4: Clicking on first product
+[2025-09-04 15:14:31] INFO  tests.RegistrationLogin - Step 5: Clicking Add to Cart
+[2025-09-04 15:14:31] INFO  tests.RegistrationLogin - Step 6: Closing Browser
+[2025-09-04 15:14:32] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 15:14:33] INFO  tests.RegistrationLogin - Step 2: Navigating to Homepage
+[2025-09-04 15:14:35] INFO  tests.RegistrationLogin - Step 3: Clicking on Books
+[2025-09-04 15:14:36] INFO  tests.RegistrationLogin - Step 4: Clicking on first product
+[2025-09-04 15:14:38] INFO  tests.RegistrationLogin - Step 5: Clicking Add to Cart
+[2025-09-04 15:14:38] INFO  tests.RegistrationLogin - Step 6: Closing Browser
+[2025-09-04 15:14:39] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 15:14:40] INFO  tests.RegistrationLogin - Step 2: Navigating to Homepage
+[2025-09-04 15:14:42] INFO  tests.RegistrationLogin - Step 3: Clicking on Jewelry category
+[2025-09-04 15:14:44] INFO  tests.RegistrationLogin - Step 4: Clicking on 'Elegant Gemstone Necklace (rental)' product
+[2025-09-04 15:14:45] INFO  tests.RegistrationLogin - Step 5: Opening rental Start Date picker
+[2025-09-04 15:14:45] INFO  tests.RegistrationLogin - Step 6: Selecting start date from calendar (e.g., day '5')
+[2025-09-04 15:14:45] INFO  tests.RegistrationLogin - Step 7: Opening rental End Date picker
+[2025-09-04 15:14:45] INFO  tests.RegistrationLogin - Step 8: Selecting end date from calendar (e.g., day '10')
+[2025-09-04 15:14:46] INFO  tests.RegistrationLogin - Step 9: Clicking Rent (Add to Cart) button
+[2025-09-04 15:14:46] INFO  tests.RegistrationLogin - Step 10: Validating that product was added to the cart
+[2025-09-04 15:14:46] INFO  tests.RegistrationLogin - Step 11: Closing Browser
+[2025-09-04 15:14:47] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 15:14:49] INFO  tests.RegistrationLogin - Step 2: Navigating to Homepage
+[2025-09-04 15:14:55] INFO  tests.RegistrationLogin - Step 3: Clicking on Gift Cards category
+[2025-09-04 15:14:57] INFO  tests.RegistrationLogin - Step 4: Clicking on '$25 Virtual Gift Card'
+[2025-09-04 15:14:58] INFO  tests.RegistrationLogin - Step 5: Entering required Recipient's Name
+[2025-09-04 15:14:59] INFO  tests.RegistrationLogin - Step 6: Entering required Recipient's Email
+[2025-09-04 15:14:59] INFO  tests.RegistrationLogin - Step 7: Entering required Sender's Name
+[2025-09-04 15:14:59] INFO  tests.RegistrationLogin - Step 8: Entering required Sender's Email
+[2025-09-04 15:14:59] INFO  tests.RegistrationLogin - Step 9: Entering optional Message
+[2025-09-04 15:14:59] INFO  tests.RegistrationLogin - Step 10: Clicking Add to Cart
+[2025-09-04 15:14:59] INFO  tests.RegistrationLogin - Step 11: Validating Add to Cart confirmation
+[2025-09-04 15:15:00] INFO  tests.RegistrationLogin - Step 12: Closing Browser
+[2025-09-04 16:08:59] INFO  tests.CategoryTests - Step 0: Navigating to Homepage
+[2025-09-04 16:09:00] INFO  tests.CategoryTests - Step 1: Clicking on Computers
+[2025-09-04 16:09:01] INFO  tests.CategoryTests - Step 2: Clicking on Desktops
+[2025-09-04 16:09:03] INFO  tests.CategoryTests - Step 3: Clicking on 'Build your own computer'
+[2025-09-04 16:09:05] INFO  tests.CategoryTests - Step 4: Selecting Processor
+[2025-09-04 16:09:05] INFO  tests.CategoryTests - Step 5: Selecting RAM
+[2025-09-04 16:09:06] INFO  tests.CategoryTests - Step 6: Selecting HDD
+[2025-09-04 16:09:06] INFO  tests.CategoryTests - Step 7: Selecting OS
+[2025-09-04 16:09:06] INFO  tests.CategoryTests - Step 8: Selecting Software
+[2025-09-04 16:09:07] INFO  tests.CategoryTests - Step 9: Clicking Add to Cart
+[2025-09-04 16:09:08] INFO  tests.CategoryTests - Step 10: Navigating to Homepage
+[2025-09-04 16:09:09] INFO  tests.CategoryTests - Step 11: Clicking on Electronics
+[2025-09-04 16:09:11] INFO  tests.CategoryTests - Step 12: Clicking on 'Cell phones' subcategory
+[2025-09-04 16:09:13] INFO  tests.CategoryTests - Step 13: Clicking on 'HTC One Mini Blue'
+[2025-09-04 16:09:15] INFO  tests.CategoryTests - Step 14: Clicking Add to Cart
+[2025-09-04 16:09:15] INFO  tests.CategoryTests - Step 15: Validating Add to Cart confirmation
+[2025-09-04 16:09:17] INFO  tests.CategoryTests - Step 16: Navigating to Homepage
+[2025-09-04 16:09:17] INFO  tests.CategoryTests - Step 17: Clicking on Apparel
+[2025-09-04 16:09:20] INFO  tests.CategoryTests - Step 18: Clicking on 'Shoes' subcategory
+[2025-09-04 16:09:21] INFO  tests.CategoryTests - Step 19: Clicking on 'adidas Consortium Campus 80s Running Shoes'
+[2025-09-04 16:09:24] INFO  tests.CategoryTests - Step 20: Selecting required option (Size)
+[2025-09-04 16:09:24] INFO  tests.CategoryTests - Step 21: Clicking Add to Cart
+[2025-09-04 16:09:24] INFO  tests.CategoryTests - Step 22: Validating Add to Cart confirmation
+[2025-09-04 16:09:26] INFO  tests.CategoryTests - Step 23: Navigating to Homepage
+[2025-09-04 16:09:27] INFO  tests.CategoryTests - Step 24: Clicking on Digital downloads
+[2025-09-04 16:09:29] INFO  tests.CategoryTests - Step 25: Clicking on first product
+[2025-09-04 16:09:31] INFO  tests.CategoryTests - Step 26: Clicking Add to Cart
+[2025-09-04 16:09:33] INFO  tests.CategoryTests - Step 27: Navigating to Homepage
+[2025-09-04 16:09:33] INFO  tests.CategoryTests - Step 28: Clicking on Books
+[2025-09-04 16:09:36] INFO  tests.CategoryTests - Step 29: Clicking on first product
+[2025-09-04 16:09:37] INFO  tests.CategoryTests - Step 30: Clicking Add to Cart
+[2025-09-04 16:09:39] INFO  tests.CategoryTests - Step 31: Navigating to Homepage
+[2025-09-04 16:09:39] INFO  tests.CategoryTests - Step 32: Clicking on Jewelry category
+[2025-09-04 16:09:41] INFO  tests.CategoryTests - Step 33: Clicking on 'Elegant Gemstone Necklace (rental)' product
+[2025-09-04 16:09:43] INFO  tests.CategoryTests - Step 34: Opening rental Start Date picker
+[2025-09-04 16:09:43] INFO  tests.CategoryTests - Step 35: Selecting start date from calendar (e.g., day '5')
+[2025-09-04 16:09:44] INFO  tests.CategoryTests - Step 36: Opening rental End Date picker
+[2025-09-04 16:09:44] INFO  tests.CategoryTests - Step 37: Selecting end date from calendar (e.g., day '10')
+[2025-09-04 16:09:44] INFO  tests.CategoryTests - Step 38: Clicking Rent (Add to Cart) button
+[2025-09-04 16:09:45] INFO  tests.CategoryTests - Step 39: Validating that product was added to the cart
+[2025-09-04 16:09:46] INFO  tests.CategoryTests - Step 40: Navigating to Homepage
+[2025-09-04 16:09:47] INFO  tests.CategoryTests - Step 41: Clicking on Gift Cards category
+[2025-09-04 16:09:49] INFO  tests.CategoryTests - Step 42: Clicking on '$25 Virtual Gift Card'
+[2025-09-04 16:09:51] INFO  tests.CategoryTests - Step 43: Entering required Recipient's Name
+[2025-09-04 16:09:51] INFO  tests.CategoryTests - Step 44: Entering required Recipient's Email
+[2025-09-04 16:09:52] INFO  tests.CategoryTests - Step 45: Entering required Sender's Name
+[2025-09-04 16:09:52] INFO  tests.CategoryTests - Step 46: Entering required Sender's Email
+[2025-09-04 16:09:52] INFO  tests.CategoryTests - Step 47: Entering optional Message
+[2025-09-04 16:09:52] INFO  tests.CategoryTests - Step 48: Clicking Add to Cart
+[2025-09-04 16:09:53] INFO  tests.CategoryTests - Step 49: Validating Add to Cart confirmation
+[2025-09-04 16:14:53] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 16:14:57] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-09-04 16:14:59] INFO  tests.RegistrationLogin - Step 3: Selecting gender: Male
+[2025-09-04 16:15:00] INFO  tests.RegistrationLogin - Step 4: Entering First Name: John
+[2025-09-04 16:15:00] INFO  tests.RegistrationLogin - Step 5: Entering Last Name: Doe
+[2025-09-04 16:15:00] INFO  tests.RegistrationLogin - Step 6: Entering Email: john23@gmail.com
+[2025-09-04 16:15:00] INFO  tests.RegistrationLogin - Step 7: Entering Company: AcmeCorp
+[2025-09-04 16:15:01] INFO  tests.RegistrationLogin - Step 8: Setting Newsletter Subscription: Yes
+[2025-09-04 16:15:01] INFO  tests.RegistrationLogin - Step 9: Entering Password
+[2025-09-04 16:15:01] INFO  tests.RegistrationLogin - Step 10: Confirming Password
+[2025-09-04 16:15:01] INFO  tests.RegistrationLogin - Step 11: Clicking Register Button
+[2025-09-04 16:15:02] INFO  tests.RegistrationLogin - Step 12: Validating Registration Success Message
+[2025-09-04 16:15:02] INFO  tests.RegistrationLogin - Step 13:  Registration completed successfully for: john23@gmail.com
+[2025-09-04 16:15:02] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 16:15:04] INFO  tests.RegistrationLogin - Step 2: Navigating to Login Page
+[2025-09-04 16:15:20] INFO  tests.RegistrationLogin - Step 3: Entering Email: john23@gmail.com
+[2025-09-04 16:15:20] INFO  tests.RegistrationLogin - Step 4: Entering Password
+[2025-09-04 16:15:20] INFO  tests.RegistrationLogin - Step 5: Clicking Login Button
+[2025-09-04 16:15:20] INFO  tests.RegistrationLogin - Step 6: Validating Login Success
+[2025-09-04 16:25:52] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 16:25:55] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-09-04 16:25:58] INFO  tests.RegistrationLogin - Step 3: Selecting gender: Male
+[2025-09-04 16:25:58] INFO  tests.RegistrationLogin - Step 4: Entering First Name: John
+[2025-09-04 16:25:58] INFO  tests.RegistrationLogin - Step 5: Entering Last Name: Doe
+[2025-09-04 16:25:58] INFO  tests.RegistrationLogin - Step 6: Entering Email: john23@gmail.com
+[2025-09-04 16:25:59] INFO  tests.RegistrationLogin - Step 7: Entering Company: AcmeCorp
+[2025-09-04 16:25:59] INFO  tests.RegistrationLogin - Step 8: Setting Newsletter Subscription: Yes
+[2025-09-04 16:25:59] INFO  tests.RegistrationLogin - Step 9: Entering Password
+[2025-09-04 16:25:59] INFO  tests.RegistrationLogin - Step 10: Confirming Password
+[2025-09-04 16:25:59] INFO  tests.RegistrationLogin - Step 11: Clicking Register Button
+[2025-09-04 16:26:00] INFO  tests.RegistrationLogin - Step 12: Validating Registration Success Message
+[2025-09-04 16:26:10] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-04 16:26:11] INFO  tests.RegistrationLogin - Step 2: Navigating to Login Page
+[2025-09-04 16:26:13] INFO  tests.RegistrationLogin - Step 3: Entering Email: john23@gmail.com
+[2025-09-04 16:26:13] INFO  tests.RegistrationLogin - Step 4: Entering Password
+[2025-09-04 16:26:13] INFO  tests.RegistrationLogin - Step 5: Clicking Login Button
+[2025-09-04 16:26:15] INFO  tests.RegistrationLogin - Step 6: Validating Login Success
+[2025-09-04 16:26:15] INFO  tests.RegistrationLogin - Step 7:  Login successful for user: john23@gmail.com
+[2025-09-04 16:26:21] INFO  tests.CategoryTests - Step 0: Navigating to Homepage
+[2025-09-04 16:26:21] INFO  tests.CategoryTests - Step 1: Clicking on Computers
+[2025-09-04 16:26:23] INFO  tests.CategoryTests - Step 2: Clicking on Desktops
+[2025-09-04 16:26:24] INFO  tests.CategoryTests - Step 3: Clicking on 'Build your own computer'
+[2025-09-04 16:26:25] INFO  tests.CategoryTests - Step 4: Selecting Processor
+[2025-09-04 16:26:25] INFO  tests.CategoryTests - Step 5: Selecting RAM
+[2025-09-04 16:26:26] INFO  tests.CategoryTests - Step 6: Selecting HDD
+[2025-09-04 16:26:26] INFO  tests.CategoryTests - Step 7: Selecting OS
+[2025-09-04 16:26:26] INFO  tests.CategoryTests - Step 8: Selecting Software
+[2025-09-04 16:26:26] INFO  tests.CategoryTests - Step 9: Clicking Add to Cart
+[2025-09-04 16:26:28] INFO  tests.CategoryTests - Step 10: Navigating to Homepage
+[2025-09-04 16:26:28] INFO  tests.CategoryTests - Step 11: Clicking on Electronics
+[2025-09-04 16:26:30] INFO  tests.CategoryTests - Step 12: Clicking on 'Cell phones' subcategory
+[2025-09-04 16:26:31] INFO  tests.CategoryTests - Step 13: Clicking on 'HTC One Mini Blue'
+[2025-09-04 16:26:32] INFO  tests.CategoryTests - Step 14: Clicking Add to Cart
+[2025-09-04 16:26:32] INFO  tests.CategoryTests - Step 15: Validating Add to Cart confirmation
+[2025-09-04 16:26:33] INFO  tests.CategoryTests - Step 16: Navigating to Homepage
+[2025-09-04 16:26:34] INFO  tests.CategoryTests - Step 17: Clicking on Apparel
+[2025-09-04 16:26:35] INFO  tests.CategoryTests - Step 18: Clicking on 'Shoes' subcategory
+[2025-09-04 16:26:36] INFO  tests.CategoryTests - Step 19: Clicking on 'adidas Consortium Campus 80s Running Shoes'
+[2025-09-04 16:26:37] INFO  tests.CategoryTests - Step 20: Selecting required option (Size)
+[2025-09-04 16:26:37] INFO  tests.CategoryTests - Step 21: Clicking Add to Cart
+[2025-09-04 16:26:38] INFO  tests.CategoryTests - Step 22: Validating Add to Cart confirmation
+[2025-09-04 16:26:39] INFO  tests.CategoryTests - Step 23: Navigating to Homepage
+[2025-09-04 16:26:40] INFO  tests.CategoryTests - Step 24: Clicking on Digital downloads
+[2025-09-04 16:26:41] INFO  tests.CategoryTests - Step 25: Clicking on first product
+[2025-09-04 16:26:42] INFO  tests.CategoryTests - Step 26: Clicking Add to Cart
+[2025-09-04 16:26:44] INFO  tests.CategoryTests - Step 27: Navigating to Homepage
+[2025-09-04 16:26:44] INFO  tests.CategoryTests - Step 28: Clicking on Books
+[2025-09-04 16:26:46] INFO  tests.CategoryTests - Step 29: Clicking on first product
+[2025-09-04 16:26:47] INFO  tests.CategoryTests - Step 30: Clicking Add to Cart
+[2025-09-04 16:26:48] INFO  tests.CategoryTests - Step 31: Navigating to Homepage
+[2025-09-04 16:26:49] INFO  tests.CategoryTests - Step 32: Clicking on Jewelry category
+[2025-09-04 16:26:50] INFO  tests.CategoryTests - Step 33: Clicking on 'Elegant Gemstone Necklace (rental)' product
+[2025-09-04 16:26:51] INFO  tests.CategoryTests - Step 34: Opening rental Start Date picker
+[2025-09-04 16:26:51] INFO  tests.CategoryTests - Step 35: Selecting start date from calendar (e.g., day '5')
+[2025-09-04 16:26:51] INFO  tests.CategoryTests - Step 36: Opening rental End Date picker
+[2025-09-04 16:26:52] INFO  tests.CategoryTests - Step 37: Selecting end date from calendar (e.g., day '10')
+[2025-09-04 16:26:52] INFO  tests.CategoryTests - Step 38: Clicking Rent (Add to Cart) button
+[2025-09-04 16:26:52] INFO  tests.CategoryTests - Step 39: Validating that product was added to the cart
+[2025-09-04 16:26:53] INFO  tests.CategoryTests - Step 40: Navigating to Homepage
+[2025-09-04 16:26:54] INFO  tests.CategoryTests - Step 41: Clicking on Gift Cards category
+[2025-09-04 16:26:55] INFO  tests.CategoryTests - Step 42: Clicking on '$25 Virtual Gift Card'
+[2025-09-04 16:26:56] INFO  tests.CategoryTests - Step 43: Entering required Recipient's Name
+[2025-09-04 16:26:56] INFO  tests.CategoryTests - Step 44: Entering required Recipient's Email
+[2025-09-04 16:26:56] INFO  tests.CategoryTests - Step 45: Entering required Sender's Name
+[2025-09-04 16:26:56] INFO  tests.CategoryTests - Step 46: Entering required Sender's Email
+[2025-09-04 16:26:56] INFO  tests.CategoryTests - Step 47: Entering optional Message
+[2025-09-04 16:26:57] INFO  tests.CategoryTests - Step 48: Clicking Add to Cart
+[2025-09-04 16:26:57] INFO  tests.CategoryTests - Step 49: Validating Add to Cart confirmation
+[2025-09-06 14:44:43] INFO  tests.CategoryTests - Step 0: Navigating to Homepage
+[2025-09-06 14:44:45] INFO  tests.CategoryTests - Step 1: Clicking on Computers
+[2025-09-06 14:44:46] INFO  tests.CategoryTests - Step 2: Clicking on Desktops
+[2025-09-06 14:44:48] INFO  tests.CategoryTests - Step 3: Clicking on 'Build your own computer'
+[2025-09-06 14:44:49] INFO  tests.CategoryTests - Step 4: Selecting Processor
+[2025-09-06 14:44:49] INFO  tests.CategoryTests - Step 5: Selecting RAM
+[2025-09-06 14:44:50] INFO  tests.CategoryTests - Step 6: Selecting HDD
+[2025-09-06 14:44:50] INFO  tests.CategoryTests - Step 7: Selecting OS
+[2025-09-06 14:44:50] INFO  tests.CategoryTests - Step 8: Selecting Software
+[2025-09-06 14:44:50] INFO  tests.CategoryTests - Step 9: Clicking Add to Cart
+[2025-09-06 14:44:52] INFO  tests.CategoryTests - Step 10: Navigating to Homepage
+[2025-09-06 14:44:53] INFO  tests.CategoryTests - Step 11: Clicking on Electronics
+[2025-09-06 14:44:54] INFO  tests.CategoryTests - Step 12: Clicking on 'Cell phones' subcategory
+[2025-09-06 14:44:55] INFO  tests.CategoryTests - Step 13: Clicking on 'HTC One Mini Blue'
+[2025-09-06 14:44:57] INFO  tests.CategoryTests - Step 14: Clicking Add to Cart
+[2025-09-06 14:44:57] INFO  tests.CategoryTests - Step 15: Validating Add to Cart confirmation
+[2025-09-06 14:44:58] INFO  tests.CategoryTests - Step 16: Navigating to Homepage
+[2025-09-06 14:44:59] INFO  tests.CategoryTests - Step 17: Clicking on Apparel
+[2025-09-06 14:45:01] INFO  tests.CategoryTests - Step 18: Clicking on 'Shoes' subcategory
+[2025-09-06 14:45:03] INFO  tests.CategoryTests - Step 19: Navigating to Homepage
+[2025-09-06 14:45:05] INFO  tests.CategoryTests - Step 20: Clicking on Digital downloads
+[2025-09-06 14:45:06] INFO  tests.CategoryTests - Step 21: Clicking on first product
+[2025-09-06 14:45:07] INFO  tests.CategoryTests - Step 22: Clicking Add to Cart
+[2025-09-06 14:45:10] INFO  tests.CategoryTests - Step 23: Navigating to Homepage
+[2025-09-06 14:45:11] INFO  tests.CategoryTests - Step 24: Clicking on Books
+[2025-09-06 14:45:12] INFO  tests.CategoryTests - Step 25: Clicking on first product
+[2025-09-06 14:45:14] INFO  tests.CategoryTests - Step 26: Clicking Add to Cart
+[2025-09-06 14:45:17] INFO  tests.CategoryTests - Step 27: Navigating to Homepage
+[2025-09-06 14:45:18] INFO  tests.CategoryTests - Step 28: Clicking on Jewelry category
+[2025-09-06 14:45:21] INFO  tests.CategoryTests - Step 29: Clicking on 'Elegant Gemstone Necklace (rental)' product
+[2025-09-06 14:45:22] INFO  tests.CategoryTests - Step 30: Opening rental Start Date picker
+[2025-09-06 14:45:23] INFO  tests.CategoryTests - Step 31: Selecting start date from calendar (e.g., day '5')
+[2025-09-06 14:45:23] INFO  tests.CategoryTests - Step 32: Opening rental End Date picker
+[2025-09-06 14:45:23] INFO  tests.CategoryTests - Step 33: Selecting end date from calendar (e.g., day '10')
+[2025-09-06 14:45:24] INFO  tests.CategoryTests - Step 34: Clicking Rent (Add to Cart) button
+[2025-09-06 14:45:24] INFO  tests.CategoryTests - Step 35: Validating that product was added to the cart
+[2025-09-06 14:45:35] INFO  tests.CategoryTests - Step 36: Navigating to Homepage
+[2025-09-06 14:45:36] INFO  tests.CategoryTests - Step 37: Clicking on Gift Cards category
+[2025-09-06 14:45:37] INFO  tests.CategoryTests - Step 38: Clicking on '$25 Virtual Gift Card'
+[2025-09-06 14:45:39] INFO  tests.CategoryTests - Step 39: Entering required Recipient's Name
+[2025-09-06 14:45:39] INFO  tests.CategoryTests - Step 40: Entering required Recipient's Email
+[2025-09-06 14:45:39] INFO  tests.CategoryTests - Step 41: Entering required Sender's Name
+[2025-09-06 14:45:40] INFO  tests.CategoryTests - Step 42: Entering required Sender's Email
+[2025-09-06 14:45:40] INFO  tests.CategoryTests - Step 43: Entering optional Message
+[2025-09-06 14:45:40] INFO  tests.CategoryTests - Step 44: Clicking Add to Cart
+[2025-09-06 14:45:40] INFO  tests.CategoryTests - Step 45: Validating Add to Cart confirmation
+[2025-09-06 14:56:29] INFO  tests.CategoryTests - Step 0: Navigating to Homepage
+[2025-09-06 14:56:29] INFO  tests.CategoryTests - Step 1: Clicking on Computers
+[2025-09-06 14:56:30] INFO  tests.CategoryTests - Step 2: Clicking on Desktops
+[2025-09-06 14:56:31] INFO  tests.CategoryTests - Step 3: Clicking on 'Build your own computer'
+[2025-09-06 14:56:33] INFO  tests.CategoryTests - Step 4: Selecting Processor
+[2025-09-06 14:56:33] INFO  tests.CategoryTests - Step 5: Selecting RAM
+[2025-09-06 14:56:33] INFO  tests.CategoryTests - Step 6: Selecting HDD
+[2025-09-06 14:56:33] INFO  tests.CategoryTests - Step 7: Selecting OS
+[2025-09-06 14:56:34] INFO  tests.CategoryTests - Step 8: Selecting Software
+[2025-09-06 14:56:34] INFO  tests.CategoryTests - Step 9: Clicking Add to Cart
+[2025-09-06 14:56:37] INFO  tests.CategoryTests - Step 10: Navigating to Homepage
+[2025-09-06 14:56:37] INFO  tests.CategoryTests - Step 11: Clicking on Electronics
+[2025-09-06 14:56:38] INFO  tests.CategoryTests - Step 12: Clicking on 'Cell phones' subcategory
+[2025-09-06 14:56:39] INFO  tests.CategoryTests - Step 13: Clicking on 'HTC One Mini Blue'
+[2025-09-06 14:56:41] INFO  tests.CategoryTests - Step 14: Clicking Add to Cart
+[2025-09-06 14:56:41] INFO  tests.CategoryTests - Step 15: Validating Add to Cart confirmation
+[2025-09-06 14:56:43] INFO  tests.CategoryTests - Step 16: Navigating to Homepage
+[2025-09-06 14:56:44] INFO  tests.CategoryTests - Step 17: Clicking on Apparel
+[2025-09-06 14:56:45] INFO  tests.CategoryTests - Step 18: Clicking on 'Shoes' subcategory
+[2025-09-06 14:56:49] INFO  tests.CategoryTests - Step 19: Clicking on 'adidas Consortium Campus 80s Running Shoes'
+[2025-09-06 14:56:50] INFO  tests.CategoryTests - Step 20: Selecting required option (Size)
+[2025-09-06 14:56:51] INFO  tests.CategoryTests - Step 21: Clicking Add to Cart
+[2025-09-06 14:56:51] INFO  tests.CategoryTests - Step 22: Validating Add to Cart confirmation
+[2025-09-06 14:56:53] INFO  tests.CategoryTests - Step 23: Navigating to Homepage
+[2025-09-06 14:56:54] INFO  tests.CategoryTests - Step 24: Clicking on Digital downloads
+[2025-09-06 14:56:56] INFO  tests.CategoryTests - Step 25: Clicking on first product
+[2025-09-06 14:56:57] INFO  tests.CategoryTests - Step 26: Clicking Add to Cart
+[2025-09-06 14:57:00] INFO  tests.CategoryTests - Step 27: Navigating to Homepage
+[2025-09-06 14:57:00] INFO  tests.CategoryTests - Step 28: Clicking on Books
+[2025-09-06 14:57:02] INFO  tests.CategoryTests - Step 29: Clicking on first product
+[2025-09-06 14:57:04] INFO  tests.CategoryTests - Step 30: Clicking Add to Cart
+[2025-09-06 14:57:06] INFO  tests.CategoryTests - Step 31: Navigating to Homepage
+[2025-09-06 14:57:07] INFO  tests.CategoryTests - Step 32: Clicking on Jewelry category
+[2025-09-06 14:57:08] INFO  tests.CategoryTests - Step 33: Clicking on 'Elegant Gemstone Necklace (rental)' product
+[2025-09-06 14:57:10] INFO  tests.CategoryTests - Step 34: Opening rental Start Date picker
+[2025-09-06 14:57:10] INFO  tests.CategoryTests - Step 35: Selecting start date from calendar (e.g., day '6')
+[2025-09-06 14:57:10] INFO  tests.CategoryTests - Step 36: Opening rental End Date picker
+[2025-09-06 14:57:11] INFO  tests.CategoryTests - Step 37: Selecting end date from calendar (e.g., day '10')
+[2025-09-06 14:57:11] INFO  tests.CategoryTests - Step 38: Clicking Rent (Add to Cart) button
+[2025-09-06 14:57:11] INFO  tests.CategoryTests - Step 39: Validating that product was added to the cart
+[2025-09-06 14:57:23] INFO  tests.CategoryTests - Step 40: Navigating to Homepage
+[2025-09-06 14:57:23] INFO  tests.CategoryTests - Step 41: Clicking on Gift Cards category
+[2025-09-06 14:57:25] INFO  tests.CategoryTests - Step 42: Clicking on '$25 Virtual Gift Card'
+[2025-09-06 14:57:55] INFO  tests.CategoryTests - Step 0: Navigating to Homepage
+[2025-09-06 14:57:56] INFO  tests.CategoryTests - Step 1: Clicking on Computers
+[2025-09-06 14:57:57] INFO  tests.CategoryTests - Step 2: Clicking on Desktops
+[2025-09-06 14:58:02] INFO  tests.CategoryTests - Step 3: Clicking on 'Build your own computer'
+[2025-09-06 14:58:04] INFO  tests.CategoryTests - Step 4: Selecting Processor
+[2025-09-06 14:58:04] INFO  tests.CategoryTests - Step 5: Selecting RAM
+[2025-09-06 14:58:04] INFO  tests.CategoryTests - Step 6: Selecting HDD
+[2025-09-06 14:58:04] INFO  tests.CategoryTests - Step 7: Selecting OS
+[2025-09-06 14:58:04] INFO  tests.CategoryTests - Step 8: Selecting Software
+[2025-09-06 14:58:04] INFO  tests.CategoryTests - Step 9: Clicking Add to Cart
+[2025-09-06 14:58:07] INFO  tests.CategoryTests - Step 10: Navigating to Homepage
+[2025-09-06 14:58:07] INFO  tests.CategoryTests - Step 11: Clicking on Electronics
+[2025-09-06 14:58:08] INFO  tests.CategoryTests - Step 12: Clicking on 'Cell phones' subcategory
+[2025-09-06 14:58:09] INFO  tests.CategoryTests - Step 13: Clicking on 'HTC One Mini Blue'
+[2025-09-06 14:58:11] INFO  tests.CategoryTests - Step 14: Clicking Add to Cart
+[2025-09-06 14:58:12] INFO  tests.CategoryTests - Step 15: Validating Add to Cart confirmation
+[2025-09-06 14:58:13] INFO  tests.CategoryTests - Step 16: Navigating to Homepage
+[2025-09-06 14:58:14] INFO  tests.CategoryTests - Step 17: Clicking on Apparel
+[2025-09-06 14:58:16] INFO  tests.CategoryTests - Step 18: Clicking on 'Shoes' subcategory
+[2025-09-06 14:58:17] INFO  tests.CategoryTests - Step 19: Clicking on 'adidas Consortium Campus 80s Running Shoes'
+[2025-09-06 14:58:22] INFO  tests.CategoryTests - Step 20: Selecting required option (Size)
+[2025-09-06 14:58:23] INFO  tests.CategoryTests - Step 21: Clicking Add to Cart
+[2025-09-06 14:58:23] INFO  tests.CategoryTests - Step 22: Validating Add to Cart confirmation
+[2025-09-06 14:58:27] INFO  tests.CategoryTests - Step 23: Navigating to Homepage
+[2025-09-06 14:58:30] INFO  tests.CategoryTests - Step 24: Clicking on Digital downloads
+[2025-09-06 14:58:30] INFO  tests.CategoryTests - Step 25: Clicking on first product
+[2025-09-06 14:58:32] INFO  tests.CategoryTests - Step 26: Clicking Add to Cart
+[2025-09-06 14:58:34] INFO  tests.CategoryTests - Step 27: Navigating to Homepage
+[2025-09-06 14:58:37] INFO  tests.CategoryTests - Step 28: Clicking on Books
+[2025-09-06 14:58:38] INFO  tests.CategoryTests - Step 29: Clicking on first product
+[2025-09-06 14:58:39] INFO  tests.CategoryTests - Step 30: Clicking Add to Cart
+[2025-09-06 14:58:41] INFO  tests.CategoryTests - Step 31: Navigating to Homepage
+[2025-09-06 14:58:42] INFO  tests.CategoryTests - Step 32: Clicking on Jewelry category
+[2025-09-06 14:58:44] INFO  tests.CategoryTests - Step 33: Clicking on 'Elegant Gemstone Necklace (rental)' product
+[2025-09-06 14:58:45] INFO  tests.CategoryTests - Step 34: Opening rental Start Date picker
+[2025-09-06 14:58:45] INFO  tests.CategoryTests - Step 35: Selecting start date from calendar (e.g., day '6')
+[2025-09-06 14:58:45] INFO  tests.CategoryTests - Step 36: Opening rental End Date picker
+[2025-09-06 14:58:45] INFO  tests.CategoryTests - Step 37: Selecting end date from calendar (e.g., day '10')
+[2025-09-06 14:58:45] INFO  tests.CategoryTests - Step 38: Clicking Rent (Add to Cart) button
+[2025-09-06 14:58:46] INFO  tests.CategoryTests - Step 39: Validating that product was added to the cart
+[2025-09-06 14:58:50] INFO  tests.CategoryTests - Step 40: Navigating to Homepage
+[2025-09-06 14:58:51] INFO  tests.CategoryTests - Step 41: Clicking on Gift Cards category
+[2025-09-06 14:58:52] INFO  tests.CategoryTests - Step 42: Clicking on '$25 Virtual Gift Card'
+[2025-09-06 14:58:54] INFO  tests.CategoryTests - Step 43: Entering required Recipient's Name
+[2025-09-06 14:58:54] INFO  tests.CategoryTests - Step 44: Entering required Recipient's Email
+[2025-09-06 14:58:54] INFO  tests.CategoryTests - Step 45: Entering required Sender's Name
+[2025-09-06 14:58:54] INFO  tests.CategoryTests - Step 46: Entering required Sender's Email
+[2025-09-06 14:58:54] INFO  tests.CategoryTests - Step 47: Entering optional Message
+[2025-09-06 14:58:54] INFO  tests.CategoryTests - Step 48: Clicking Add to Cart
+[2025-09-06 14:58:55] INFO  tests.CategoryTests - Step 49: Validating Add to Cart confirmation
+[2025-09-06 15:08:48] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-09-06 15:08:52] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-09-06 15:08:54] INFO  tests.RegistrationLogin - Step 3: Selecting gender: Male
+[2025-09-06 15:08:55] INFO  tests.RegistrationLogin - Step 4: Entering First Name: John
+[2025-09-06 15:08:55] INFO  tests.RegistrationLogin - Step 5: Entering Last Name: Doe
+[2025-09-06 15:08:55] INFO  tests.RegistrationLogin - Step 6: Entering Email: john23@gmail.com
+[2025-09-06 15:08:55] INFO  tests.RegistrationLogin - Step 7: Entering Company: AcmeCorp
+[2025-09-06 15:08:55] INFO  tests.RegistrationLogin - Step 8: Setting Newsletter Subscription: Yes
+[2025-09-06 15:08:55] INFO  tests.RegistrationLogin - Step 9: Entering Password
+[2025-09-06 15:08:55] INFO  tests.RegistrationLogin - Step 10: Confirming Password
+[2025-09-06 15:08:55] INFO  tests.RegistrationLogin - Step 11: Clicking Register Button
+[2025-09-06 15:08:56] INFO  tests.RegistrationLogin - Step 12: Validating Registration Success Message
+[2025-09-06 15:08:56] INFO  tests.RegistrationLogin - Step 13:  Registration completed successfully for: john23@gmail.com
+[2025-09-06 15:08:56] INFO  tests.RegistrationLogin - Step 14: Clicking Logout after registration/login
+[2025-09-06 15:08:58] INFO  tests.RegistrationLogin - Step 15: Logout successful
+[2025-09-06 15:08:58] INFO  tests.RegistrationLogin - Step 16: Deleted all cookies to reset session
+[2025-09-06 15:08:59] INFO  tests.RegistrationLogin - Step 17: Navigated to homepage after logout
+[2025-09-06 15:08:59] INFO  tests.RegistrationLogin - Step 18: Navigating to Login Page
+[2025-09-06 15:08:59] INFO  tests.RegistrationLogin - Step 19: Entering Email: john23@gmail.com
+[2025-09-06 15:08:59] INFO  tests.RegistrationLogin - Step 20: Entering Password
+[2025-09-06 15:08:59] INFO  tests.RegistrationLogin - Step 21: Clicking Login Button
+[2025-09-06 15:09:00] INFO  tests.RegistrationLogin - Step 22: Validating Login Success
+[2025-09-06 15:09:00] INFO  tests.RegistrationLogin - Step 23:  Login successful for user: john23@gmail.com
+[2025-09-06 15:09:00] INFO  tests.RegistrationLogin - Step 24:  Login successful for user: john23@gmail.com
+[2025-09-06 15:09:00] INFO  tests.RegistrationLogin - Step 25: Clicking Logout
+[2025-09-06 15:09:01] INFO  tests.RegistrationLogin - Step 26: Logout successful
+[2025-09-06 15:09:01] INFO  tests.RegistrationLogin - Step 27: Deleted all cookies to reset session
+[2025-09-06 15:09:02] INFO  tests.RegistrationLogin - Step 28: Navigated to homepage after logout
+[2025-09-06 15:09:02] INFO  tests.RegistrationLogin - Step 29: Closing Browser
+[2025-09-06 15:09:06] INFO  tests.CategoryTests - Step 0: Navigating to Homepage
+[2025-09-06 15:09:07] INFO  tests.CategoryTests - Step 1: Clicking on Computers
+[2025-09-06 15:09:08] INFO  tests.CategoryTests - Step 2: Clicking on Desktops
+[2025-09-06 15:09:09] INFO  tests.CategoryTests - Step 3: Clicking on 'Build your own computer'
+[2025-09-06 15:09:10] INFO  tests.CategoryTests - Step 4: Selecting Processor
+[2025-09-06 15:09:10] INFO  tests.CategoryTests - Step 5: Selecting RAM
+[2025-09-06 15:09:10] INFO  tests.CategoryTests - Step 6: Selecting HDD
+[2025-09-06 15:09:10] INFO  tests.CategoryTests - Step 7: Selecting OS
+[2025-09-06 15:09:10] INFO  tests.CategoryTests - Step 8: Selecting Software
+[2025-09-06 15:09:10] INFO  tests.CategoryTests - Step 9: Clicking Add to Cart
+[2025-09-06 15:09:12] INFO  tests.CategoryTests - Step 10: Navigating to Homepage
+[2025-09-06 15:09:13] INFO  tests.CategoryTests - Step 11: Clicking on Electronics
+[2025-09-06 15:09:14] INFO  tests.CategoryTests - Step 12: Clicking on 'Cell phones' subcategory
+[2025-09-06 15:09:15] INFO  tests.CategoryTests - Step 13: Clicking on 'HTC One Mini Blue'
+[2025-09-06 15:09:16] INFO  tests.CategoryTests - Step 14: Clicking Add to Cart
+[2025-09-06 15:09:16] INFO  tests.CategoryTests - Step 15: Validating Add to Cart confirmation
+[2025-09-06 15:09:18] INFO  tests.CategoryTests - Step 16: Navigating to Homepage
+[2025-09-06 15:09:18] INFO  tests.CategoryTests - Step 17: Clicking on Apparel
+[2025-09-06 15:09:20] INFO  tests.CategoryTests - Step 18: Clicking on 'Shoes' subcategory
+[2025-09-06 15:09:21] INFO  tests.CategoryTests - Step 19: Clicking on 'adidas Consortium Campus 80s Running Shoes'
+[2025-09-06 15:09:23] INFO  tests.CategoryTests - Step 20: Selecting required option (Size)
+[2025-09-06 15:09:23] INFO  tests.CategoryTests - Step 21: Clicking Add to Cart
+[2025-09-06 15:09:23] INFO  tests.CategoryTests - Step 22: Validating Add to Cart confirmation
+[2025-09-06 15:09:24] INFO  tests.CategoryTests - Step 23: Navigating to Homepage
+[2025-09-06 15:09:25] INFO  tests.CategoryTests - Step 24: Clicking on Digital downloads
+[2025-09-06 15:09:28] INFO  tests.CategoryTests - Step 25: Clicking on first product
+[2025-09-06 15:09:30] INFO  tests.CategoryTests - Step 26: Clicking Add to Cart
+[2025-09-06 15:09:31] INFO  tests.CategoryTests - Step 27: Navigating to Homepage
+[2025-09-06 15:09:32] INFO  tests.CategoryTests - Step 28: Clicking on Books
+[2025-09-06 15:09:34] INFO  tests.CategoryTests - Step 29: Clicking on first product
+[2025-09-06 15:09:35] INFO  tests.CategoryTests - Step 30: Clicking Add to Cart
+[2025-09-06 15:09:37] INFO  tests.CategoryTests - Step 31: Navigating to Homepage
+[2025-09-06 15:09:40] INFO  tests.CategoryTests - Step 32: Clicking on Jewelry category
+[2025-09-06 15:09:45] INFO  tests.CategoryTests - Step 33: Clicking on 'Elegant Gemstone Necklace (rental)' product
+[2025-09-06 15:09:47] INFO  tests.CategoryTests - Step 34: Opening rental Start Date picker
+[2025-09-06 15:09:47] INFO  tests.CategoryTests - Step 35: Selecting start date from calendar (e.g., day '6')
+[2025-09-06 15:09:47] INFO  tests.CategoryTests - Step 36: Opening rental End Date picker
+[2025-09-06 15:09:47] INFO  tests.CategoryTests - Step 37: Selecting end date from calendar (e.g., day '10')
+[2025-09-06 15:09:48] INFO  tests.CategoryTests - Step 38: Clicking Rent (Add to Cart) button
+[2025-09-06 15:09:48] INFO  tests.CategoryTests - Step 39: Validating that product was added to the cart
+[2025-09-06 15:09:49] INFO  tests.CategoryTests - Step 40: Navigating to Homepage
+[2025-09-06 15:09:50] INFO  tests.CategoryTests - Step 41: Clicking on Gift Cards category
+[2025-09-06 15:09:52] INFO  tests.CategoryTests - Step 42: Clicking on '$25 Virtual Gift Card'
+[2025-09-06 15:09:55] INFO  tests.CategoryTests - Step 43: Entering required Recipient's Name
+[2025-09-06 15:09:55] INFO  tests.CategoryTests - Step 44: Entering required Recipient's Email
+[2025-09-06 15:09:55] INFO  tests.CategoryTests - Step 45: Entering required Sender's Name
+[2025-09-06 15:09:55] INFO  tests.CategoryTests - Step 46: Entering required Sender's Email
+[2025-09-06 15:09:56] INFO  tests.CategoryTests - Step 47: Entering optional Message
+[2025-09-06 15:09:56] INFO  tests.CategoryTests - Step 48: Clicking Add to Cart
+[2025-09-06 15:09:56] INFO  tests.CategoryTests - Step 49: Validating Add to Cart confirmation
+[2025-09-07 12:04:06] INFO  tests.RegistrationLogin - Step 1: Launching browser via BasePage
+[2025-09-07 12:04:13] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-09-07 12:04:17] INFO  tests.RegistrationLogin - Step 3: Validating Registration Success
+[2025-09-07 12:04:18] INFO  tests.RegistrationLogin - Step 4: Logout successful
+[2025-09-07 12:04:19] INFO  tests.RegistrationLogin - Step 5: Navigating to Login Page
+[2025-09-07 12:04:20] INFO  tests.RegistrationLogin - Step 6: Closing Browser
+[2025-09-07 12:04:24] INFO  tests.CategoryTests - Step 0: Navigating to Homepage
+[2025-09-07 12:04:25] INFO  tests.CategoryTests - Step 1: Clicking on Computers
+[2025-09-07 12:04:26] INFO  tests.CategoryTests - Step 2: Clicking on Desktops
+[2025-09-07 12:04:26] INFO  tests.CategoryTests - Step 3: Clicking on 'Build your own computer'
+[2025-09-07 12:04:27] INFO  tests.CategoryTests - Step 4: Selecting Processor
+[2025-09-07 12:04:28] INFO  tests.CategoryTests - Step 5: Selecting RAM
+[2025-09-07 12:04:28] INFO  tests.CategoryTests - Step 6: Selecting HDD
+[2025-09-07 12:05:38] INFO  tests.RegistrationLogin - Step 1: Launching browser via BasePage
+[2025-09-07 12:05:41] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-09-07 12:05:44] INFO  tests.RegistrationLogin - Step 3: Validating Registration Success
+[2025-09-07 12:05:55] INFO  tests.RegistrationLogin - Step 4: Navigating to Login Page
+[2025-09-07 12:05:56] INFO  tests.RegistrationLogin - Step 5: Closing Browser
+[2025-09-07 12:07:30] INFO  tests.RegistrationLogin - Step 1: Launching browser via BasePage
+[2025-09-07 12:07:34] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-09-07 12:07:38] INFO  tests.RegistrationLogin - Step 3: Validating Registration Success
+[2025-09-07 12:07:40] INFO  tests.RegistrationLogin - Step 4: Logout successful
+[2025-09-07 12:07:40] INFO  tests.RegistrationLogin - Step 5: Navigating to Login Page
+[2025-09-07 12:07:41] INFO  tests.RegistrationLogin - Step 6: Closing Browser
+[2025-09-07 12:09:28] INFO  tests.RegistrationLogin - Step 1: Launching browser via BasePage
+[2025-09-07 12:09:33] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-09-07 12:09:37] INFO  tests.RegistrationLogin - Step 3: Validating Registration Success
+[2025-09-07 12:09:48] INFO  tests.RegistrationLogin - Step 4: Navigating to Login Page
+[2025-09-07 12:09:50] INFO  tests.RegistrationLogin - Step 5: Login successful for user: john11@gmail.com
+[2025-09-07 12:09:55] INFO  tests.RegistrationLogin - Step 6: Logout successful
+[2025-09-07 12:09:56] INFO  tests.RegistrationLogin - Step 7: Closing Browser
+[2025-09-07 12:11:01] INFO  tests.RegistrationLogin - Step 1: Launching browser via BasePage
+[2025-09-07 12:11:06] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-09-07 12:11:10] INFO  tests.RegistrationLogin - Step 3: Validating Registration Success
+[2025-09-07 12:11:11] INFO  tests.RegistrationLogin - Step 4: Logout successful
+[2025-09-07 12:11:12] INFO  tests.RegistrationLogin - Step 5: Navigating to Login Page
+[2025-09-07 12:11:15] INFO  tests.RegistrationLogin - Step 6: Login successful for user: john98@gmail.com
+[2025-09-07 12:11:16] INFO  tests.RegistrationLogin - Step 7: Logout successful
+[2025-09-07 12:11:17] INFO  tests.RegistrationLogin - Step 8: Closing Browser
+[2025-09-07 13:18:10] INFO  tests.RegistrationLogin - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-07 13:18:21] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-09-07 13:18:26] INFO  tests.RegistrationLogin - Step 3: Validating Registration Success
+[2025-09-07 13:18:28] INFO  tests.RegistrationLogin - Step 4: Logout successful
+[2025-09-07 13:18:29] INFO  tests.RegistrationLogin - Step 5: Navigating to Login Page
+[2025-09-07 13:18:31] INFO  tests.RegistrationLogin - Step 6: Login successful for user: john97@gmail.com
+[2025-09-07 13:18:32] INFO  tests.RegistrationLogin - Step 7: Logout successful
+[2025-09-07 13:18:33] INFO  tests.RegistrationLogin - Step 8: Closing browser
+[2025-09-07 13:18:34] INFO  tests.CategoryTests - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-07 13:18:36] INFO  tests.CategoryTests - Step 2: Navigating to home page
+[2025-09-07 13:18:39] INFO  tests.CategoryTests - Step 3: Clicking on Computers
+[2025-09-07 13:18:40] INFO  tests.CategoryTests - Step 4: Clicking on Desktops
+[2025-09-07 13:18:41] INFO  tests.CategoryTests - Step 5: Clicking on 'Build your own computer'
+[2025-09-07 13:18:42] INFO  tests.CategoryTests - Step 6: Selecting Processor
+[2025-09-07 13:18:42] INFO  tests.CategoryTests - Step 7: Selecting RAM
+[2025-09-07 13:18:42] INFO  tests.CategoryTests - Step 8: Selecting HDD
+[2025-09-07 13:18:42] INFO  tests.CategoryTests - Step 9: Selecting OS
+[2025-09-07 13:18:42] INFO  tests.CategoryTests - Step 10: Selecting Software
+[2025-09-07 13:18:43] INFO  tests.CategoryTests - Step 11: Clicking Add to Cart
+[2025-09-07 13:18:43] INFO  tests.CategoryTests - Step 12: Navigating to home page
+[2025-09-07 13:18:44] INFO  tests.CategoryTests - Step 13: Clicking on Electronics
+[2025-09-07 13:18:45] INFO  tests.CategoryTests - Step 14: Clicking on 'Cell phones'
+[2025-09-07 13:18:46] INFO  tests.CategoryTests - Step 15: Clicking on 'HTC One Mini Blue'
+[2025-09-07 13:18:47] INFO  tests.CategoryTests - Step 16: Clicking Add to Cart
+[2025-09-07 13:18:48] INFO  tests.CategoryTests - Step 17: Navigating to home page
+[2025-09-07 13:18:49] INFO  tests.CategoryTests - Step 18: Clicking on Apparel
+[2025-09-07 13:18:50] INFO  tests.CategoryTests - Step 19: Clicking on Shoes
+[2025-09-07 13:18:51] INFO  tests.CategoryTests - Step 20: Clicking on adidas product
+[2025-09-07 13:18:52] INFO  tests.CategoryTests - Step 21: Selecting size
+[2025-09-07 13:18:52] INFO  tests.CategoryTests - Step 22: Clicking Add to Cart
+[2025-09-07 13:18:55] INFO  tests.CategoryTests - Step 23: Navigating to home page
+[2025-09-07 13:18:56] INFO  tests.CategoryTests - Step 24: Clicking on Digital downloads
+[2025-09-07 13:18:57] INFO  tests.CategoryTests - Step 25: Clicking on first product
+[2025-09-07 13:18:58] INFO  tests.CategoryTests - Step 26: Clicking Add to Cart
+[2025-09-07 13:18:59] INFO  tests.CategoryTests - Step 27: Navigating to home page
+[2025-09-07 13:19:00] INFO  tests.CategoryTests - Step 28: Clicking on Books
+[2025-09-07 13:19:01] INFO  tests.CategoryTests - Step 29: Clicking on first product
+[2025-09-07 13:19:02] INFO  tests.CategoryTests - Step 30: Clicking Add to Cart
+[2025-09-07 13:19:02] INFO  tests.CategoryTests - Step 31: Navigating to home page
+[2025-09-07 13:19:03] INFO  tests.CategoryTests - Step 32: Clicking on Jewelry
+[2025-09-07 13:19:04] INFO  tests.CategoryTests - Step 33: Clicking on rental product
+[2025-09-07 13:19:05] INFO  tests.CategoryTests - Step 34: Selecting rental start date
+[2025-09-07 13:19:05] INFO  tests.CategoryTests - Step 35: Selecting rental end date
+[2025-09-07 13:19:06] INFO  tests.CategoryTests - Step 36: Clicking Add to Cart
+[2025-09-07 13:19:07] INFO  tests.CategoryTests - Step 37: Navigating to home page
+[2025-09-07 13:19:08] INFO  tests.CategoryTests - Step 38: Clicking on Gift Cards
+[2025-09-07 13:19:09] INFO  tests.CategoryTests - Step 39: Clicking on $25 Virtual Gift Card
+[2025-09-07 13:19:09] INFO  tests.CategoryTests - Step 40: Filling gift card details
+[2025-09-07 13:19:10] INFO  tests.CategoryTests - Step 41: Clicking Add to Cart
+[2025-09-07 13:19:11] INFO  tests.CategoryTests - Step 42: Closing browser
+[2025-09-07 16:15:35] INFO  tests.RegistrationLogin - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-07 16:15:41] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-09-07 16:15:43] INFO  tests.RegistrationLogin - Step 3: Validating Registration Success
+[2025-09-07 16:15:54] INFO  tests.RegistrationLogin - Step 4: Navigating to Login Page
+[2025-09-07 16:15:56] INFO  tests.RegistrationLogin - Step 5: Login successful for user: john97@gmail.com
+[2025-09-07 16:15:57] INFO  tests.RegistrationLogin - Step 6: Logout successful
+[2025-09-07 16:15:58] INFO  tests.RegistrationLogin - Step 7: Closing browser
+[2025-09-07 16:15:59] INFO  tests.CategoryTests - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-07 16:16:00] INFO  tests.CategoryTests - Step 2: Navigating to home page
+[2025-09-07 16:16:01] INFO  tests.CategoryTests - Step 3: Clicking on Computers
+[2025-09-07 16:16:02] INFO  tests.CategoryTests - Step 4: Clicking on Desktops
+[2025-09-07 16:16:03] INFO  tests.CategoryTests - Step 5: Clicking on 'Build your own computer'
+[2025-09-07 16:16:04] INFO  tests.CategoryTests - Step 6: Selecting Processor
+[2025-09-07 16:16:04] INFO  tests.CategoryTests - Step 7: Selecting RAM
+[2025-09-07 16:16:04] INFO  tests.CategoryTests - Step 8: Selecting HDD
+[2025-09-07 16:16:04] INFO  tests.CategoryTests - Step 9: Selecting OS
+[2025-09-07 16:16:04] INFO  tests.CategoryTests - Step 10: Selecting Software
+[2025-09-07 16:16:05] INFO  tests.CategoryTests - Step 11: Clicking Add to Cart
+[2025-09-07 16:16:10] INFO  tests.CategoryTests - Step 12: Navigating to home page
+[2025-09-07 16:16:11] INFO  tests.CategoryTests - Step 13: Clicking on Electronics
+[2025-09-07 16:16:11] INFO  tests.CategoryTests - Step 14: Clicking on 'Cell phones'
+[2025-09-07 16:16:14] INFO  tests.CategoryTests - Step 15: Clicking on 'HTC One Mini Blue'
+[2025-09-07 16:16:16] INFO  tests.CategoryTests - Step 16: Clicking Add to Cart
+[2025-09-07 16:16:17] INFO  tests.CategoryTests - Step 17: Navigating to home page
+[2025-09-07 16:16:17] INFO  tests.CategoryTests - Step 18: Clicking on Apparel
+[2025-09-07 16:16:18] INFO  tests.CategoryTests - Step 19: Clicking on Shoes
+[2025-09-07 16:16:18] INFO  tests.CategoryTests - Step 20: Clicking on adidas product
+[2025-09-07 16:16:19] INFO  tests.CategoryTests - Step 21: Selecting size
+[2025-09-07 16:16:20] INFO  tests.CategoryTests - Step 22: Clicking Add to Cart
+[2025-09-07 16:16:20] INFO  tests.CategoryTests - Step 23: Navigating to home page
+[2025-09-07 16:16:21] INFO  tests.CategoryTests - Step 24: Clicking on Digital downloads
+[2025-09-07 16:16:22] INFO  tests.CategoryTests - Step 25: Clicking on first product
+[2025-09-07 16:16:22] INFO  tests.CategoryTests - Step 26: Clicking Add to Cart
+[2025-09-07 16:16:23] INFO  tests.CategoryTests - Step 27: Navigating to home page
+[2025-09-07 16:16:24] INFO  tests.CategoryTests - Step 28: Clicking on Books
+[2025-09-07 16:16:25] INFO  tests.CategoryTests - Step 29: Clicking on first product
+[2025-09-07 16:16:26] INFO  tests.CategoryTests - Step 30: Clicking Add to Cart
+[2025-09-07 16:16:26] INFO  tests.CategoryTests - Step 31: Navigating to home page
+[2025-09-07 16:16:27] INFO  tests.CategoryTests - Step 32: Clicking on Jewelry
+[2025-09-07 16:16:29] INFO  tests.CategoryTests - Step 33: Clicking on rental product
+[2025-09-07 16:16:29] INFO  tests.CategoryTests - Step 34: Selecting rental start date
+[2025-09-07 16:16:30] INFO  tests.CategoryTests - Step 35: Selecting rental end date
+[2025-09-07 16:16:30] INFO  tests.CategoryTests - Step 36: Clicking Add to Cart
+[2025-09-07 16:16:31] INFO  tests.CategoryTests - Step 37: Navigating to home page
+[2025-09-07 16:16:31] INFO  tests.CategoryTests - Step 38: Opening Shopping Cart
+[2025-09-07 16:16:33] INFO  tests.CategoryTests - Step 39: Accepting Terms of Service
+[2025-09-07 16:16:34] INFO  tests.CategoryTests - Step 40: Clicking Checkout
+[2025-09-07 16:16:35] INFO  tests.CategoryTests - Step 41: Clicking Checkout as Guest
+[2025-09-07 16:16:36] INFO  tests.CategoryTests - Step 42: Filling Billing Address
+[2025-09-07 16:25:15] INFO  tests.RegistrationLogin - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-07 16:25:18] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-09-07 16:25:21] INFO  tests.RegistrationLogin - Step 3: Validating Registration Success
+[2025-09-07 16:25:31] INFO  tests.RegistrationLogin - Step 4: Navigating to Login Page
+[2025-09-07 16:25:33] INFO  tests.RegistrationLogin - Step 5: Login successful for user: john97@gmail.com
+[2025-09-07 16:25:34] INFO  tests.RegistrationLogin - Step 6: Logout successful
+[2025-09-07 16:25:35] INFO  tests.RegistrationLogin - Step 7: Closing browser
+[2025-09-07 16:25:36] INFO  tests.CategoryTests - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-07 16:25:37] INFO  tests.CategoryTests - Step 2: Navigating to home page
+[2025-09-07 16:25:38] INFO  tests.CategoryTests - Step 3: Clicking on Computers
+[2025-09-07 16:25:39] INFO  tests.CategoryTests - Step 4: Clicking on Desktops
+[2025-09-07 16:25:40] INFO  tests.CategoryTests - Step 5: Clicking on 'Build your own computer'
+[2025-09-07 16:25:44] INFO  tests.CategoryTests - Step 6: Selecting Processor
+[2025-09-07 16:25:44] INFO  tests.CategoryTests - Step 7: Selecting RAM
+[2025-09-07 16:25:44] INFO  tests.CategoryTests - Step 8: Selecting HDD
+[2025-09-07 16:25:44] INFO  tests.CategoryTests - Step 9: Selecting OS
+[2025-09-07 16:25:44] INFO  tests.CategoryTests - Step 10: Selecting Software
+[2025-09-07 16:25:45] INFO  tests.CategoryTests - Step 11: Clicking Add to Cart
+[2025-09-07 16:25:45] INFO  tests.CategoryTests - Step 12: Navigating to home page
+[2025-09-07 16:25:46] INFO  tests.CategoryTests - Step 13: Clicking on Electronics
+[2025-09-07 16:25:47] INFO  tests.CategoryTests - Step 14: Clicking on 'Cell phones'
+[2025-09-07 16:25:47] INFO  tests.CategoryTests - Step 15: Clicking on 'HTC One Mini Blue'
+[2025-09-07 16:25:48] INFO  tests.CategoryTests - Step 16: Clicking Add to Cart
+[2025-09-07 16:25:49] INFO  tests.CategoryTests - Step 17: Navigating to home page
+[2025-09-07 16:25:50] INFO  tests.CategoryTests - Step 18: Clicking on Apparel
+[2025-09-07 16:25:50] INFO  tests.CategoryTests - Step 19: Clicking on Shoes
+[2025-09-07 16:25:51] INFO  tests.CategoryTests - Step 20: Clicking on adidas product
+[2025-09-07 16:25:52] INFO  tests.CategoryTests - Step 21: Selecting size
+[2025-09-07 16:25:53] INFO  tests.CategoryTests - Step 22: Clicking Add to Cart
+[2025-09-07 16:25:55] INFO  tests.CategoryTests - Step 23: Navigating to home page
+[2025-09-07 16:25:56] INFO  tests.CategoryTests - Step 24: Clicking on Digital downloads
+[2025-09-07 16:25:57] INFO  tests.CategoryTests - Step 25: Clicking on first product
+[2025-09-07 16:25:57] INFO  tests.CategoryTests - Step 26: Clicking Add to Cart
+[2025-09-07 16:25:58] INFO  tests.CategoryTests - Step 27: Navigating to home page
+[2025-09-07 16:25:59] INFO  tests.CategoryTests - Step 28: Clicking on Books
+[2025-09-07 16:26:00] INFO  tests.CategoryTests - Step 29: Clicking on first product
+[2025-09-07 16:26:00] INFO  tests.CategoryTests - Step 30: Clicking Add to Cart
+[2025-09-07 16:26:02] INFO  tests.CategoryTests - Step 31: Navigating to home page
+[2025-09-07 16:26:02] INFO  tests.CategoryTests - Step 32: Clicking on Jewelry
+[2025-09-07 16:26:03] INFO  tests.CategoryTests - Step 33: Clicking on rental product
+[2025-09-07 16:26:04] INFO  tests.CategoryTests - Step 34: Selecting rental start date
+[2025-09-07 16:26:04] INFO  tests.CategoryTests - Step 35: Selecting rental end date
+[2025-09-07 16:26:04] INFO  tests.CategoryTests - Step 36: Clicking Add to Cart
+[2025-09-07 16:26:06] INFO  tests.CategoryTests - Step 37: Navigating to home page
+[2025-09-07 16:26:06] INFO  tests.CategoryTests - Step 38: Opening Shopping Cart
+[2025-09-07 16:26:08] INFO  tests.CategoryTests - Step 39: Accepting Terms of Service
+[2025-09-07 16:26:08] INFO  tests.CategoryTests - Step 40: Clicking Checkout
+[2025-09-07 16:26:09] INFO  tests.CategoryTests - Step 41: Clicking Checkout as Guest
+[2025-09-07 16:26:10] INFO  tests.CategoryTests - Step 42: Filling Billing Address
+[2025-09-07 16:26:11] INFO  tests.CategoryTests - Step 43: Selecting Shipping Method and continue
+[2025-09-07 16:55:13] INFO  tests.CategoryTests - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-07 16:55:16] INFO  tests.CategoryTests - Step 2: Navigating to home page
+[2025-09-07 16:55:32] INFO  tests.CategoryTests - Step 3: Clicking on Computers
+[2025-09-07 16:55:33] INFO  tests.CategoryTests - Step 4: Clicking on Desktops
+[2025-09-07 16:55:34] INFO  tests.CategoryTests - Step 5: Clicking on 'Build your own computer'
+[2025-09-07 16:55:35] INFO  tests.CategoryTests - Step 6: Selecting Processor
+[2025-09-07 16:55:35] INFO  tests.CategoryTests - Step 7: Selecting RAM
+[2025-09-07 16:55:35] INFO  tests.CategoryTests - Step 8: Selecting HDD
+[2025-09-07 16:55:35] INFO  tests.CategoryTests - Step 9: Selecting OS
+[2025-09-07 16:55:35] INFO  tests.CategoryTests - Step 10: Selecting Software
+[2025-09-07 16:55:35] INFO  tests.CategoryTests - Step 11: Clicking Add to Cart
+[2025-09-07 16:55:36] INFO  tests.CategoryTests - Step 12: Navigating to home page
+[2025-09-07 16:55:37] INFO  tests.CategoryTests - Step 13: Clicking on Electronics
+[2025-09-07 16:55:38] INFO  tests.CategoryTests - Step 14: Clicking on 'Cell phones'
+[2025-09-07 16:55:39] INFO  tests.CategoryTests - Step 15: Clicking on 'HTC One Mini Blue'
+[2025-09-07 16:55:40] INFO  tests.CategoryTests - Step 16: Clicking Add to Cart
+[2025-09-07 16:55:41] INFO  tests.CategoryTests - Step 17: Navigating to home page
+[2025-09-07 16:55:41] INFO  tests.CategoryTests - Step 18: Clicking on Apparel
+[2025-09-07 16:55:42] INFO  tests.CategoryTests - Step 19: Clicking on Shoes
+[2025-09-07 16:55:43] INFO  tests.CategoryTests - Step 20: Clicking on adidas product
+[2025-09-07 16:55:44] INFO  tests.CategoryTests - Step 21: Selecting size
+[2025-09-07 16:55:44] INFO  tests.CategoryTests - Step 22: Clicking Add to Cart
+[2025-09-07 16:55:44] INFO  tests.CategoryTests - Step 23: Navigating to home page
+[2025-09-07 16:55:45] INFO  tests.CategoryTests - Step 24: Clicking on Digital downloads
+[2025-09-07 16:55:46] INFO  tests.CategoryTests - Step 25: Clicking on first product
+[2025-09-07 16:55:48] INFO  tests.CategoryTests - Step 26: Clicking Add to Cart
+[2025-09-07 16:55:48] INFO  tests.CategoryTests - Step 27: Navigating to home page
+[2025-09-07 16:55:49] INFO  tests.CategoryTests - Step 28: Clicking on Books
+[2025-09-07 16:55:50] INFO  tests.CategoryTests - Step 29: Clicking on first product
+[2025-09-07 16:55:50] INFO  tests.CategoryTests - Step 30: Clicking Add to Cart
+[2025-09-07 16:55:51] INFO  tests.CategoryTests - Step 31: Navigating to home page
+[2025-09-07 16:55:52] INFO  tests.CategoryTests - Step 32: Clicking on Jewelry
+[2025-09-07 16:55:53] INFO  tests.CategoryTests - Step 33: Clicking on rental product
+[2025-09-07 16:55:54] INFO  tests.CategoryTests - Step 34: Selecting rental start date
+[2025-09-07 16:55:54] INFO  tests.CategoryTests - Step 35: Selecting rental end date
+[2025-09-07 16:55:54] INFO  tests.CategoryTests - Step 36: Clicking Add to Cart
+[2025-09-07 16:55:55] INFO  tests.CategoryTests - Step 37: Navigating to home page
+[2025-09-07 16:55:55] INFO  tests.CategoryTests - Step 38: Opening Shopping Cart
+[2025-09-07 16:55:57] INFO  tests.CategoryTests - Step 39: Accepting Terms of Service
+[2025-09-07 16:55:57] INFO  tests.CategoryTests - Step 40: Clicking Checkout
+[2025-09-07 16:55:59] INFO  tests.CategoryTests - Step 41: Checking for Checkout as Guest option
+[2025-09-07 16:55:59] INFO  tests.CategoryTests - Step 42: Clicking Checkout as Guest
+[2025-09-07 16:56:00] INFO  tests.CategoryTests - Step 43: Filling Billing Address
+[2025-09-07 16:56:00] INFO  tests.CategoryTests - Step 44: Saving Billing Address
+[2025-09-07 16:56:01] INFO  tests.CategoryTests - Step 45: Selecting Shipping Method and Continue
+[2025-09-07 16:56:01] INFO  tests.CategoryTests - Step 46: Navigating to home page
+[2025-09-07 16:56:02] INFO  tests.CategoryTests - Step 47: Clicking on Gift Cards
+[2025-09-07 16:56:02] INFO  tests.CategoryTests - Step 48: Clicking on $25 Virtual Gift Card
+[2025-09-07 16:56:03] INFO  tests.CategoryTests - Step 49: Filling gift card details
+[2025-09-07 16:56:04] INFO  tests.CategoryTests - Step 50: Clicking Add to Cart
+[2025-09-07 16:56:05] INFO  tests.CategoryTests - Step 51: Closing browser
+[2025-09-07 16:58:05] INFO  tests.CategoryTests - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-07 16:58:07] INFO  tests.CategoryTests - Step 2: Navigating to home page
+[2025-09-07 16:58:08] INFO  tests.CategoryTests - Step 3: Clicking on Computers
+[2025-09-07 16:58:09] INFO  tests.CategoryTests - Step 4: Clicking on Desktops
+[2025-09-07 16:58:10] INFO  tests.CategoryTests - Step 5: Clicking on 'Build your own computer'
+[2025-09-07 16:58:11] INFO  tests.CategoryTests - Step 6: Selecting Processor
+[2025-09-07 16:58:11] INFO  tests.CategoryTests - Step 7: Selecting RAM
+[2025-09-07 16:58:11] INFO  tests.CategoryTests - Step 8: Selecting HDD
+[2025-09-07 16:58:11] INFO  tests.CategoryTests - Step 9: Selecting OS
+[2025-09-07 16:58:11] INFO  tests.CategoryTests - Step 10: Selecting Software
+[2025-09-07 16:58:11] INFO  tests.CategoryTests - Step 11: Clicking Add to Cart
+[2025-09-07 16:58:12] INFO  tests.CategoryTests - Step 12: Navigating to home page
+[2025-09-07 16:58:13] INFO  tests.CategoryTests - Step 13: Clicking on Electronics
+[2025-09-07 16:58:13] INFO  tests.CategoryTests - Step 14: Clicking on 'Cell phones'
+[2025-09-07 16:58:14] INFO  tests.CategoryTests - Step 15: Clicking on 'HTC One Mini Blue'
+[2025-09-07 16:58:16] INFO  tests.CategoryTests - Step 16: Clicking Add to Cart
+[2025-09-07 16:58:17] INFO  tests.CategoryTests - Step 17: Navigating to home page
+[2025-09-07 16:58:17] INFO  tests.CategoryTests - Step 18: Clicking on Apparel
+[2025-09-07 16:58:18] INFO  tests.CategoryTests - Step 19: Clicking on Shoes
+[2025-09-07 16:58:19] INFO  tests.CategoryTests - Step 20: Clicking on adidas product
+[2025-09-07 16:58:20] INFO  tests.CategoryTests - Step 21: Selecting size
+[2025-09-07 16:58:20] INFO  tests.CategoryTests - Step 22: Clicking Add to Cart
+[2025-09-07 16:58:21] INFO  tests.CategoryTests - Step 23: Navigating to home page
+[2025-09-07 16:58:21] INFO  tests.CategoryTests - Step 24: Clicking on Digital downloads
+[2025-09-07 16:58:22] INFO  tests.CategoryTests - Step 25: Clicking on first product
+[2025-09-07 16:58:23] INFO  tests.CategoryTests - Step 26: Clicking Add to Cart
+[2025-09-07 16:58:24] INFO  tests.CategoryTests - Step 27: Navigating to home page
+[2025-09-07 16:58:25] INFO  tests.CategoryTests - Step 28: Clicking on Books
+[2025-09-07 16:58:25] INFO  tests.CategoryTests - Step 29: Clicking on first product
+[2025-09-07 16:58:26] INFO  tests.CategoryTests - Step 30: Clicking Add to Cart
+[2025-09-07 16:58:27] INFO  tests.CategoryTests - Step 31: Navigating to home page
+[2025-09-07 16:58:27] INFO  tests.CategoryTests - Step 32: Clicking on Jewelry
+[2025-09-07 16:58:28] INFO  tests.CategoryTests - Step 33: Clicking on rental product
+[2025-09-07 16:58:29] INFO  tests.CategoryTests - Step 34: Selecting rental start date
+[2025-09-07 16:58:29] INFO  tests.CategoryTests - Step 35: Selecting rental end date
+[2025-09-07 16:58:30] INFO  tests.CategoryTests - Step 36: Clicking Add to Cart
+[2025-09-07 16:58:30] INFO  tests.CategoryTests - Step 37: Navigating to home page
+[2025-09-07 16:58:31] INFO  tests.CategoryTests - Step 38: Opening Shopping Cart
+[2025-09-07 16:58:32] INFO  tests.CategoryTests - Step 39: Accepting Terms of Service
+[2025-09-07 16:58:32] INFO  tests.CategoryTests - Step 40: Clicking Checkout
+[2025-09-07 16:58:33] INFO  tests.CategoryTests - Step 41: Checking for Checkout as Guest option
+[2025-09-07 16:58:33] INFO  tests.CategoryTests - Step 42: Clicking Checkout as Guest
+[2025-09-07 16:58:34] INFO  tests.CategoryTests - Step 43: Filling Billing Address
+[2025-09-07 16:58:35] INFO  tests.CategoryTests - Step 44: Saving Billing Address
+[2025-09-07 16:58:35] INFO  tests.CategoryTests - Step 45: Selecting Shipping Method and Continue
+[2025-09-07 16:58:36] INFO  tests.CategoryTests - Step 46: Navigating to home page
+[2025-09-07 16:58:37] INFO  tests.CategoryTests - Step 47: Clicking on Gift Cards
+[2025-09-07 16:58:37] INFO  tests.CategoryTests - Step 48: Clicking on $25 Virtual Gift Card
+[2025-09-07 16:58:38] INFO  tests.CategoryTests - Step 49: Filling gift card details
+[2025-09-07 16:58:38] INFO  tests.CategoryTests - Step 50: Clicking Add to Cart
+[2025-09-07 16:58:39] INFO  tests.CategoryTests - Step 51: Closing browser
+[2025-09-07 20:33:36] INFO  tests.CategoryTests - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-07 20:33:42] INFO  tests.CategoryTests - Step 2: Navigating to home page
+[2025-09-07 20:33:43] INFO  tests.CategoryTests - Step 3: Clicking on Computers
+[2025-09-07 20:33:45] INFO  tests.CategoryTests - Step 4: Clicking on Desktops
+[2025-09-07 20:33:46] INFO  tests.CategoryTests - Step 5: Clicking on 'Build your own computer'
+[2025-09-07 20:33:51] INFO  tests.CategoryTests - Step 6: Selecting Processor
+[2025-09-07 20:33:51] INFO  tests.CategoryTests - Step 7: Selecting RAM
+[2025-09-07 20:33:52] INFO  tests.CategoryTests - Step 8: Selecting HDD
+[2025-09-07 20:33:52] INFO  tests.CategoryTests - Step 9: Selecting OS
+[2025-09-07 20:33:52] INFO  tests.CategoryTests - Step 10: Selecting Software
+[2025-09-07 20:33:52] INFO  tests.CategoryTests - Step 11: Clicking Add to Cart
+[2025-09-07 20:33:53] INFO  tests.CategoryTests - Step 12: Navigating to home page
+[2025-09-07 20:33:54] INFO  tests.CategoryTests - Step 13: Clicking on Electronics
+[2025-09-07 20:33:55] INFO  tests.CategoryTests - Step 14: Clicking on 'Cell phones'
+[2025-09-07 20:33:56] INFO  tests.CategoryTests - Step 15: Clicking on 'HTC One Mini Blue'
+[2025-09-07 20:33:57] INFO  tests.CategoryTests - Step 16: Clicking Add to Cart
+[2025-09-07 20:33:58] INFO  tests.CategoryTests - Step 17: Navigating to home page
+[2025-09-07 20:33:59] INFO  tests.CategoryTests - Step 18: Clicking on Apparel
+[2025-09-07 20:34:00] INFO  tests.CategoryTests - Step 19: Clicking on Shoes
+[2025-09-07 20:34:01] INFO  tests.CategoryTests - Step 20: Clicking on adidas product
+[2025-09-07 20:34:02] INFO  tests.CategoryTests - Step 21: Selecting size
+[2025-09-07 20:34:03] INFO  tests.CategoryTests - Step 22: Clicking Add to Cart
+[2025-09-07 20:34:04] INFO  tests.CategoryTests - Step 23: Navigating to home page
+[2025-09-07 20:34:05] INFO  tests.CategoryTests - Step 24: Clicking on Digital downloads
+[2025-09-07 20:34:06] INFO  tests.CategoryTests - Step 25: Clicking on first product
+[2025-09-07 20:34:08] INFO  tests.CategoryTests - Step 26: Clicking Add to Cart
+[2025-09-07 20:34:09] INFO  tests.CategoryTests - Step 27: Navigating to home page
+[2025-09-07 20:34:10] INFO  tests.CategoryTests - Step 28: Clicking on Books
+[2025-09-07 20:34:11] INFO  tests.CategoryTests - Step 29: Clicking on first product
+[2025-09-07 20:34:12] INFO  tests.CategoryTests - Step 30: Clicking Add to Cart
+[2025-09-07 20:34:13] INFO  tests.CategoryTests - Step 31: Navigating to home page
+[2025-09-07 20:34:14] INFO  tests.CategoryTests - Step 32: Clicking on Jewelry
+[2025-09-07 20:34:15] INFO  tests.CategoryTests - Step 33: Clicking on rental product
+[2025-09-07 20:34:17] INFO  tests.CategoryTests - Step 34: Selecting rental start date
+[2025-09-07 20:34:17] INFO  tests.CategoryTests - Step 35: Selecting rental end date
+[2025-09-07 20:34:18] INFO  tests.CategoryTests - Step 36: Clicking Add to Cart
+[2025-09-07 20:34:19] INFO  tests.CategoryTests - Step 37: Navigating to home page
+[2025-09-07 20:34:20] INFO  tests.CategoryTests - Step 38: Opening Shopping Cart
+[2025-09-07 20:34:22] INFO  tests.CategoryTests - Step 39: Accepting Terms of Service
+[2025-09-07 20:34:22] INFO  tests.CategoryTests - Step 40: Clicking Checkout
+[2025-09-07 20:34:23] INFO  tests.CategoryTests - Step 41: Checking for Checkout as Guest option
+[2025-09-07 20:34:24] INFO  tests.CategoryTests - Step 42: Clicking Checkout as Guest
+[2025-09-07 20:34:25] INFO  tests.CategoryTests - Step 43: Filling Billing Address
+[2025-09-07 20:34:27] INFO  tests.CategoryTests - Step 44: Saving Billing Address
+[2025-09-07 20:34:27] INFO  tests.CategoryTests - Step 45: Selecting Shipping Method and Continue
+[2025-09-07 20:34:28] INFO  tests.CategoryTests - Step 46: Navigating to home page
+[2025-09-07 20:34:29] INFO  tests.CategoryTests - Step 47: Clicking on Gift Cards
+[2025-09-07 20:34:30] INFO  tests.CategoryTests - Step 48: Clicking on $25 Virtual Gift Card
+[2025-09-07 20:34:32] INFO  tests.CategoryTests - Step 49: Filling gift card details
+[2025-09-07 20:34:33] INFO  tests.CategoryTests - Step 50: Clicking Add to Cart
+[2025-09-07 20:34:34] INFO  tests.CategoryTests - Step 51: Closing browser
+[2025-09-07 20:35:06] INFO  tests.CategoryTests - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-07 20:35:09] INFO  tests.CategoryTests - Step 2: Navigating to home page
+[2025-09-07 20:35:10] INFO  tests.CategoryTests - Step 3: Clicking on Computers
+[2025-09-07 20:35:11] INFO  tests.CategoryTests - Step 4: Clicking on Desktops
+[2025-09-07 20:35:12] INFO  tests.CategoryTests - Step 5: Clicking on 'Build your own computer'
+[2025-09-07 20:35:14] INFO  tests.CategoryTests - Step 6: Selecting Processor
+[2025-09-07 20:35:14] INFO  tests.CategoryTests - Step 7: Selecting RAM
+[2025-09-07 20:35:14] INFO  tests.CategoryTests - Step 8: Selecting HDD
+[2025-09-07 20:35:14] INFO  tests.CategoryTests - Step 9: Selecting OS
+[2025-09-07 20:35:15] INFO  tests.CategoryTests - Step 10: Selecting Software
+[2025-09-07 20:35:15] INFO  tests.CategoryTests - Step 11: Clicking Add to Cart
+[2025-09-07 20:35:16] INFO  tests.CategoryTests - Step 12: Navigating to home page
+[2025-09-07 20:35:16] INFO  tests.CategoryTests - Step 13: Clicking on Electronics
+[2025-09-07 20:35:17] INFO  tests.CategoryTests - Step 14: Clicking on 'Cell phones'
+[2025-09-07 20:35:19] INFO  tests.CategoryTests - Step 15: Clicking on 'HTC One Mini Blue'
+[2025-09-07 20:35:20] INFO  tests.CategoryTests - Step 16: Clicking Add to Cart
+[2025-09-07 20:35:21] INFO  tests.CategoryTests - Step 17: Navigating to home page
+[2025-09-07 20:35:22] INFO  tests.CategoryTests - Step 18: Clicking on Apparel
+[2025-09-07 20:35:23] INFO  tests.CategoryTests - Step 19: Clicking on Shoes
+[2025-09-07 20:35:24] INFO  tests.CategoryTests - Step 20: Clicking on adidas product
+[2025-09-07 20:35:25] INFO  tests.CategoryTests - Step 21: Selecting size
+[2025-09-07 20:35:26] INFO  tests.CategoryTests - Step 22: Clicking Add to Cart
+[2025-09-07 20:35:27] INFO  tests.CategoryTests - Step 23: Navigating to home page
+[2025-09-07 20:35:33] INFO  tests.CategoryTests - Step 24: Clicking on Digital downloads
+[2025-09-07 20:35:34] INFO  tests.CategoryTests - Step 25: Clicking on first product
+[2025-09-07 20:35:35] INFO  tests.CategoryTests - Step 26: Clicking Add to Cart
+[2025-09-07 20:35:36] INFO  tests.CategoryTests - Step 27: Navigating to home page
+[2025-09-07 20:35:37] INFO  tests.CategoryTests - Step 28: Clicking on Books
+[2025-09-07 20:35:38] INFO  tests.CategoryTests - Step 29: Clicking on first product
+[2025-09-07 20:35:39] INFO  tests.CategoryTests - Step 30: Clicking Add to Cart
+[2025-09-07 20:35:40] INFO  tests.CategoryTests - Step 31: Navigating to home page
+[2025-09-07 20:35:41] INFO  tests.CategoryTests - Step 32: Clicking on Jewelry
+[2025-09-07 20:35:42] INFO  tests.CategoryTests - Step 33: Clicking on rental product
+[2025-09-07 20:35:44] INFO  tests.CategoryTests - Step 34: Selecting rental start date
+[2025-09-07 20:35:44] INFO  tests.CategoryTests - Step 35: Selecting rental end date
+[2025-09-07 20:35:45] INFO  tests.CategoryTests - Step 36: Clicking Add to Cart
+[2025-09-07 20:35:46] INFO  tests.CategoryTests - Step 37: Navigating to home page
+[2025-09-07 20:35:47] INFO  tests.CategoryTests - Step 38: Opening Shopping Cart
+[2025-09-07 20:35:49] INFO  tests.CategoryTests - Step 39: Accepting Terms of Service
+[2025-09-07 20:35:49] INFO  tests.CategoryTests - Step 40: Clicking Checkout
+[2025-09-07 20:35:50] INFO  tests.CategoryTests - Step 41: Checking for Checkout as Guest option
+[2025-09-07 20:35:50] INFO  tests.CategoryTests - Step 42: Clicking Checkout as Guest
+[2025-09-07 20:35:52] INFO  tests.CategoryTests - Step 43: Filling Billing Address
+[2025-09-07 20:35:53] INFO  tests.CategoryTests - Step 44: Saving Billing Address
+[2025-09-07 20:35:53] INFO  tests.CategoryTests - Step 45: Selecting Shipping Method and Continue
+[2025-09-07 20:35:54] INFO  tests.CategoryTests - Step 46: Navigating to home page
+[2025-09-07 20:35:57] INFO  tests.CategoryTests - Step 47: Clicking on Gift Cards
+[2025-09-07 20:35:58] INFO  tests.CategoryTests - Step 48: Clicking on $25 Virtual Gift Card
+[2025-09-07 20:35:58] INFO  tests.CategoryTests - Step 49: Filling gift card details
+[2025-09-07 20:35:59] INFO  tests.CategoryTests - Step 50: Clicking Add to Cart
+[2025-09-07 20:36:00] INFO  tests.CategoryTests - Step 51: Closing browser
+[2025-09-07 22:16:11] INFO  tests.CategoryTests - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-07 22:16:17] INFO  tests.CategoryTests - Step 2: Navigating to home page
+[2025-09-07 22:16:20] INFO  tests.CategoryTests - Step 3: Clicking on Computers
+[2025-09-07 22:16:22] INFO  tests.CategoryTests - Step 4: Clicking on Desktops
+[2025-09-07 22:16:23] INFO  tests.CategoryTests - Step 5: Clicking on 'Build your own computer'
+[2025-09-07 22:16:24] INFO  tests.CategoryTests - Step 6: Selecting Processor
+[2025-09-07 22:16:24] INFO  tests.CategoryTests - Step 7: Selecting RAM
+[2025-09-07 22:16:25] INFO  tests.CategoryTests - Step 8: Selecting HDD
+[2025-09-07 22:16:25] INFO  tests.CategoryTests - Step 9: Selecting OS
+[2025-09-07 22:16:25] INFO  tests.CategoryTests - Step 10: Selecting Software
+[2025-09-07 22:16:25] INFO  tests.CategoryTests - Step 11: Clicking Add to Cart
+[2025-09-07 22:16:26] INFO  tests.CategoryTests - Step 12: Navigating to home page
+[2025-09-07 22:16:27] INFO  tests.CategoryTests - Step 13: Clicking on Electronics
+[2025-09-07 22:16:28] INFO  tests.CategoryTests - Step 14: Clicking on 'Cell phones'
+[2025-09-07 22:16:29] INFO  tests.CategoryTests - Step 15: Clicking on 'HTC One Mini Blue'
+[2025-09-07 22:16:30] INFO  tests.CategoryTests - Step 16: Clicking Add to Cart
+[2025-09-07 22:16:31] INFO  tests.CategoryTests - Step 17: Navigating to home page
+[2025-09-07 22:16:32] INFO  tests.CategoryTests - Step 18: Clicking on Apparel
+[2025-09-07 22:16:33] INFO  tests.CategoryTests - Step 19: Clicking on Shoes
+[2025-09-07 22:16:33] INFO  tests.CategoryTests - Step 20: Clicking on adidas product
+[2025-09-07 22:16:34] INFO  tests.CategoryTests - Step 21: Selecting size
+[2025-09-07 22:16:35] INFO  tests.CategoryTests - Step 22: Clicking Add to Cart
+[2025-09-07 22:16:36] INFO  tests.CategoryTests - Step 23: Navigating to home page
+[2025-09-07 22:16:36] INFO  tests.CategoryTests - Step 24: Clicking on Digital downloads
+[2025-09-07 22:16:37] INFO  tests.CategoryTests - Step 25: Clicking on first product
+[2025-09-07 22:16:38] INFO  tests.CategoryTests - Step 26: Clicking Add to Cart
+[2025-09-07 22:16:39] INFO  tests.CategoryTests - Step 27: Navigating to home page
+[2025-09-07 22:16:40] INFO  tests.CategoryTests - Step 28: Clicking on Books
+[2025-09-07 22:16:41] INFO  tests.CategoryTests - Step 29: Clicking on first product
+[2025-09-07 22:16:41] INFO  tests.CategoryTests - Step 30: Clicking Add to Cart
+[2025-09-07 22:16:42] INFO  tests.CategoryTests - Step 31: Navigating to home page
+[2025-09-07 22:16:43] INFO  tests.CategoryTests - Step 32: Clicking on Jewelry
+[2025-09-07 22:16:45] INFO  tests.CategoryTests - Step 33: Clicking on rental product
+[2025-09-07 22:16:46] INFO  tests.CategoryTests - Step 34: Selecting rental start date
+[2025-09-07 22:16:46] INFO  tests.CategoryTests - Step 35: Selecting rental end date
+[2025-09-07 22:16:46] INFO  tests.CategoryTests - Step 36: Clicking Add to Cart
+[2025-09-07 22:16:47] INFO  tests.CategoryTests - Step 37: Navigating to home page
+[2025-09-07 22:16:48] INFO  tests.CategoryTests - Step 38: Opening Shopping Cart
+[2025-09-07 22:16:49] INFO  tests.CategoryTests - Step 39: Accepting Terms of Service
+[2025-09-07 22:16:49] INFO  tests.CategoryTests - Step 40: Clicking Checkout
+[2025-09-07 22:16:54] INFO  tests.CategoryTests - Step 41: Checking for Checkout as Guest option
+[2025-09-07 22:16:54] INFO  tests.CategoryTests - Step 42: Clicking Checkout as Guest
+[2025-09-07 22:16:55] INFO  tests.CategoryTests - Step 43: Filling Billing Address
+[2025-09-07 22:16:57] INFO  tests.CategoryTests - Step 44: Saving Billing Address
+[2025-09-07 22:16:57] INFO  tests.CategoryTests - Step 45: Selecting Shipping Method and Continue
+[2025-09-07 22:16:58] INFO  tests.CategoryTests - Step 46: Navigating to home page
+[2025-09-07 22:16:59] INFO  tests.CategoryTests - Step 47: Clicking on Gift Cards
+[2025-09-07 22:17:00] INFO  tests.CategoryTests - Step 48: Clicking on $25 Virtual Gift Card
+[2025-09-07 22:17:03] INFO  tests.CategoryTests - Step 49: Filling gift card details
+[2025-09-07 22:17:03] INFO  tests.CategoryTests - Step 50: Clicking Add to Cart
+[2025-09-07 22:17:04] INFO  tests.CategoryTests - Step 51: Closing browser
+[2025-09-07 22:17:34] INFO  tests.CategoryTests - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-07 22:17:36] INFO  tests.CategoryTests - Step 2: Navigating to home page
+[2025-09-07 22:17:38] INFO  tests.CategoryTests - Step 3: Clicking on Computers
+[2025-09-07 22:17:39] INFO  tests.CategoryTests - Step 4: Clicking on Desktops
+[2025-09-07 22:17:44] INFO  tests.CategoryTests - Step 5: Clicking on 'Build your own computer'
+[2025-09-07 22:17:45] INFO  tests.CategoryTests - Step 6: Selecting Processor
+[2025-09-07 22:17:45] INFO  tests.CategoryTests - Step 7: Selecting RAM
+[2025-09-07 22:17:46] INFO  tests.CategoryTests - Step 8: Selecting HDD
+[2025-09-07 22:17:46] INFO  tests.CategoryTests - Step 9: Selecting OS
+[2025-09-07 22:17:46] INFO  tests.CategoryTests - Step 10: Selecting Software
+[2025-09-07 22:17:46] INFO  tests.CategoryTests - Step 11: Clicking Add to Cart
+[2025-09-07 22:17:48] INFO  tests.CategoryTests - Step 12: Navigating to home page
+[2025-09-07 22:17:49] INFO  tests.CategoryTests - Step 13: Clicking on Electronics
+[2025-09-07 22:17:49] INFO  tests.CategoryTests - Step 14: Clicking on 'Cell phones'
+[2025-09-07 22:17:50] INFO  tests.CategoryTests - Step 15: Clicking on 'HTC One Mini Blue'
+[2025-09-07 22:17:51] INFO  tests.CategoryTests - Step 16: Clicking Add to Cart
+[2025-09-07 22:17:52] INFO  tests.CategoryTests - Step 17: Navigating to home page
+[2025-09-07 22:17:53] INFO  tests.CategoryTests - Step 18: Clicking on Apparel
+[2025-09-07 22:17:54] INFO  tests.CategoryTests - Step 19: Clicking on Shoes
+[2025-09-07 22:17:55] INFO  tests.CategoryTests - Step 20: Clicking on adidas product
+[2025-09-07 22:17:56] INFO  tests.CategoryTests - Step 21: Selecting size
+[2025-09-07 22:17:56] INFO  tests.CategoryTests - Step 22: Clicking Add to Cart
+[2025-09-07 22:17:57] INFO  tests.CategoryTests - Step 23: Navigating to home page
+[2025-09-07 22:17:58] INFO  tests.CategoryTests - Step 24: Clicking on Digital downloads
+[2025-09-07 22:17:59] INFO  tests.CategoryTests - Step 25: Clicking on first product
+[2025-09-07 22:18:00] INFO  tests.CategoryTests - Step 26: Clicking Add to Cart
+[2025-09-07 22:18:01] INFO  tests.CategoryTests - Step 27: Navigating to home page
+[2025-09-07 22:18:02] INFO  tests.CategoryTests - Step 28: Clicking on Books
+[2025-09-07 22:18:03] INFO  tests.CategoryTests - Step 29: Clicking on first product
+[2025-09-07 22:18:03] INFO  tests.CategoryTests - Step 30: Clicking Add to Cart
+[2025-09-07 22:18:04] INFO  tests.CategoryTests - Step 31: Navigating to home page
+[2025-09-07 22:18:05] INFO  tests.CategoryTests - Step 32: Clicking on Jewelry
+[2025-09-07 22:18:06] INFO  tests.CategoryTests - Step 33: Clicking on rental product
+[2025-09-07 22:18:07] INFO  tests.CategoryTests - Step 34: Selecting rental start date
+[2025-09-07 22:18:08] INFO  tests.CategoryTests - Step 35: Selecting rental end date
+[2025-09-07 22:18:08] INFO  tests.CategoryTests - Step 36: Clicking Add to Cart
+[2025-09-07 22:18:09] INFO  tests.CategoryTests - Step 37: Navigating to home page
+[2025-09-07 22:18:10] INFO  tests.CategoryTests - Step 38: Opening Shopping Cart
+[2025-09-07 22:18:11] INFO  tests.CategoryTests - Step 39: Accepting Terms of Service
+[2025-09-07 22:18:11] INFO  tests.CategoryTests - Step 40: Clicking Checkout
+[2025-09-07 22:18:13] INFO  tests.CategoryTests - Step 41: Checking for Checkout as Guest option
+[2025-09-07 22:18:13] INFO  tests.CategoryTests - Step 42: Clicking Checkout as Guest
+[2025-09-07 22:18:14] INFO  tests.CategoryTests - Step 43: Filling Billing Address
+[2025-09-07 22:18:15] INFO  tests.CategoryTests - Step 44: Saving Billing Address
+[2025-09-07 22:18:15] INFO  tests.CategoryTests - Step 45: Selecting Shipping Method and Continue
+[2025-09-07 22:18:16] INFO  tests.CategoryTests - Step 46: Navigating to home page
+[2025-09-07 22:18:17] INFO  tests.CategoryTests - Step 47: Clicking on Gift Cards
+[2025-09-07 22:18:18] INFO  tests.CategoryTests - Step 48: Clicking on $25 Virtual Gift Card
+[2025-09-07 22:18:19] INFO  tests.CategoryTests - Step 49: Filling gift card details
+[2025-09-07 22:18:20] INFO  tests.CategoryTests - Step 50: Clicking Add to Cart
+[2025-09-07 22:18:20] INFO  tests.CategoryTests - Step 51: Closing browser
+[2025-09-07 22:36:02] INFO  tests.CategoryAndCheckoutTest - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-07 22:36:07] INFO  tests.CategoryAndCheckoutTest - Step 2: Navigating to home page
+[2025-09-07 22:36:09] INFO  tests.CategoryAndCheckoutTest - Step 3: Clicking on Computers
+[2025-09-07 22:36:14] INFO  tests.CategoryAndCheckoutTest - Step 4: Navigating to home page
+[2025-09-07 22:36:15] INFO  tests.CategoryAndCheckoutTest - Step 5: Clicking on Electronics
+[2025-09-07 22:36:18] INFO  tests.CategoryAndCheckoutTest - Step 6: Navigating to home page
+[2025-09-07 22:36:18] INFO  tests.CategoryAndCheckoutTest - Step 7: Clicking on Apparel
+[2025-09-07 22:36:22] INFO  tests.CategoryAndCheckoutTest - Step 8: Navigating to home page
+[2025-09-07 22:36:22] INFO  tests.CategoryAndCheckoutTest - Step 9: Clicking on Digital downloads
+[2025-09-07 22:36:24] INFO  tests.CategoryAndCheckoutTest - Step 10: Navigating to home page
+[2025-09-07 22:36:26] INFO  tests.CategoryAndCheckoutTest - Step 11: Clicking on Books
+[2025-09-07 22:36:28] INFO  tests.CategoryAndCheckoutTest - Step 12: Navigating to home page
+[2025-09-07 22:36:29] INFO  tests.CategoryAndCheckoutTest - Step 13: Clicking on Jewelry
+[2025-09-07 22:36:32] INFO  tests.CategoryAndCheckoutTest - Step 14: Navigating to home page
+[2025-09-07 22:36:33] INFO  tests.CategoryAndCheckoutTest - Step 15: Clicking on Gift Cards
+[2025-09-07 22:36:36] INFO  tests.CategoryAndCheckoutTest - Step 16: Navigating to home page
+[2025-09-07 22:36:36] INFO  tests.CategoryAndCheckoutTest - Step 17: Opening Shopping Cart
+[2025-09-07 22:36:39] INFO  tests.CategoryAndCheckoutTest - Step 18: Accepting Terms of Service
+[2025-09-07 22:36:39] INFO  tests.CategoryAndCheckoutTest - Step 19: Clicking Checkout
+[2025-09-07 22:36:40] INFO  tests.CategoryAndCheckoutTest - Step 20: Choosing Guest Checkout
+[2025-09-07 22:36:41] INFO  tests.CategoryAndCheckoutTest - Step 21: Filling Billing Address
+[2025-09-07 22:36:43] INFO  tests.CategoryAndCheckoutTest - Step 22: Clicking Next on Billing Address
+[2025-09-07 22:36:43] INFO  tests.CategoryAndCheckoutTest - Step 23: Selecting Shipping Method
+[2025-09-07 22:36:44] INFO  tests.CategoryAndCheckoutTest - Step 24: Selecting Payment Method
+[2025-09-07 22:36:44] INFO  tests.CategoryAndCheckoutTest - Step 25: Filling Payment Information
+[2025-09-07 22:36:45] INFO  tests.CategoryAndCheckoutTest - Step 26: Confirming Order
+[2025-09-07 22:36:46] INFO  tests.CategoryAndCheckoutTest - Step 27: Verifying Order Confirmation
+[2025-09-07 22:36:47] INFO  tests.CategoryAndCheckoutTest - Step 28: Checkout completed successfully
+[2025-09-07 22:36:47] INFO  tests.CategoryAndCheckoutTest - Step 29: Closing browser after completing checkout
+[2025-09-07 23:21:52] INFO  tests.CategoryAndCheckoutTest - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-07 23:21:57] INFO  tests.CategoryAndCheckoutTest - Step 2: Navigating to home page
+[2025-09-07 23:21:59] INFO  tests.CategoryAndCheckoutTest - Step 3: Clicking on Computers
+[2025-09-07 23:22:02] INFO  tests.CategoryAndCheckoutTest - Step 4: Navigating to home page
+[2025-09-07 23:22:03] INFO  tests.CategoryAndCheckoutTest - Step 5: Clicking on Electronics
+[2025-09-07 23:22:05] INFO  tests.CategoryAndCheckoutTest - Step 6: Navigating to home page
+[2025-09-07 23:22:06] INFO  tests.CategoryAndCheckoutTest - Step 7: Clicking on Apparel
+[2025-09-07 23:22:10] INFO  tests.CategoryAndCheckoutTest - Step 8: Navigating to home page
+[2025-09-07 23:22:10] INFO  tests.CategoryAndCheckoutTest - Step 9: Clicking on Digital downloads
+[2025-09-07 23:22:12] INFO  tests.CategoryAndCheckoutTest - Step 10: Navigating to home page
+[2025-09-07 23:22:12] INFO  tests.CategoryAndCheckoutTest - Step 11: Clicking on Books
+[2025-09-07 23:22:14] INFO  tests.CategoryAndCheckoutTest - Step 12: Navigating to home page
+[2025-09-07 23:22:15] INFO  tests.CategoryAndCheckoutTest - Step 13: Clicking on Jewelry
+[2025-09-07 23:22:18] INFO  tests.CategoryAndCheckoutTest - Step 14: Navigating to home page
+[2025-09-07 23:22:18] INFO  tests.CategoryAndCheckoutTest - Step 15: Clicking on Gift Cards
+[2025-09-07 23:22:20] INFO  tests.CategoryAndCheckoutTest - Step 16: Navigating to home page
+[2025-09-07 23:22:21] INFO  tests.CategoryAndCheckoutTest - Step 17: Opening Shopping Cart
+[2025-09-07 23:22:23] INFO  tests.CategoryAndCheckoutTest - Step 18: Accepting Terms of Service
+[2025-09-07 23:22:23] INFO  tests.CategoryAndCheckoutTest - Step 19: Clicking Checkout
+[2025-09-07 23:22:25] INFO  tests.CategoryAndCheckoutTest - Step 20: Choosing Guest Checkout
+[2025-09-07 23:22:26] INFO  tests.CategoryAndCheckoutTest - Step 21: Filling Billing Address
+[2025-09-07 23:22:27] INFO  tests.CategoryAndCheckoutTest - Step 22: Clicking Next on Billing Address
+[2025-09-07 23:22:27] INFO  tests.CategoryAndCheckoutTest - Step 23: Selecting Shipping Method
+[2025-09-07 23:22:28] INFO  tests.CategoryAndCheckoutTest - Step 24: Selecting Payment Method
+[2025-09-07 23:22:28] INFO  tests.CategoryAndCheckoutTest - Step 25: Filling Payment Information
+[2025-09-07 23:22:29] INFO  tests.CategoryAndCheckoutTest - Step 26: Confirming Order
+[2025-09-07 23:22:29] INFO  tests.CategoryAndCheckoutTest - Step 27: Verifying Order Confirmation
+[2025-09-07 23:22:31] INFO  tests.CategoryAndCheckoutTest - Step 28: Checkout completed successfully
+[2025-09-07 23:22:31] INFO  tests.CategoryAndCheckoutTest - Step 29: Closing browser after completing checkout
+[2025-09-07 23:42:33] INFO  tests.CategoryAndCheckoutTest - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-07 23:42:38] INFO  tests.CategoryAndCheckoutTest - Step 2: Navigating to home page
+[2025-09-07 23:42:41] INFO  tests.CategoryAndCheckoutTest - Step 3: Clicking on Computers
+[2025-09-07 23:42:46] INFO  tests.CategoryAndCheckoutTest - Step 4: Navigating to home page
+[2025-09-07 23:42:48] INFO  tests.CategoryAndCheckoutTest - Step 5: Clicking on Electronics
+[2025-09-07 23:42:51] INFO  tests.CategoryAndCheckoutTest - Step 6: Navigating to home page
+[2025-09-07 23:42:52] INFO  tests.CategoryAndCheckoutTest - Step 7: Clicking on Apparel
+[2025-09-07 23:42:56] INFO  tests.CategoryAndCheckoutTest - Step 8: Navigating to home page
+[2025-09-07 23:42:57] INFO  tests.CategoryAndCheckoutTest - Step 9: Clicking on Digital downloads
+[2025-09-07 23:42:59] INFO  tests.CategoryAndCheckoutTest - Step 10: Navigating to home page
+[2025-09-07 23:43:00] INFO  tests.CategoryAndCheckoutTest - Step 11: Clicking on Books
+[2025-09-07 23:43:02] INFO  tests.CategoryAndCheckoutTest - Step 12: Navigating to home page
+[2025-09-07 23:43:03] INFO  tests.CategoryAndCheckoutTest - Step 13: Clicking on Jewelry
+[2025-09-07 23:43:07] INFO  tests.CategoryAndCheckoutTest - Step 14: Navigating to home page
+[2025-09-07 23:43:07] INFO  tests.CategoryAndCheckoutTest - Step 15: Clicking on Gift Cards
+[2025-09-07 23:43:11] INFO  tests.CategoryAndCheckoutTest - Step 16: Navigating to home page
+[2025-09-07 23:43:11] INFO  tests.CategoryAndCheckoutTest - Step 17: Opening Shopping Cart
+[2025-09-07 23:43:13] INFO  tests.CategoryAndCheckoutTest - Step 18: Accepting Terms of Service
+[2025-09-07 23:43:13] INFO  tests.CategoryAndCheckoutTest - Step 19: Clicking Checkout
+[2025-09-07 23:43:14] INFO  tests.CategoryAndCheckoutTest - Step 20: Choosing Guest Checkout
+[2025-09-07 23:43:15] INFO  tests.CategoryAndCheckoutTest - Step 21: Filling Billing Address
+[2025-09-07 23:43:17] INFO  tests.CategoryAndCheckoutTest - Step 22: Clicking Next on Billing Address
+[2025-09-07 23:43:18] INFO  tests.CategoryAndCheckoutTest - Step 23: Selecting Shipping Method
+[2025-09-07 23:43:18] INFO  tests.CategoryAndCheckoutTest - Step 24: Selecting Payment Method
+[2025-09-07 23:43:19] INFO  tests.CategoryAndCheckoutTest - Step 25: Filling Payment Information
+[2025-09-07 23:43:20] INFO  tests.CategoryAndCheckoutTest - Step 26: Confirming Order
+[2025-09-07 23:43:21] INFO  tests.CategoryAndCheckoutTest - Step 27: Verifying Order Confirmation
+[2025-09-07 23:43:22] INFO  tests.CategoryAndCheckoutTest - Step 28: Checkout completed successfully
+[2025-09-07 23:43:22] INFO  tests.CategoryAndCheckoutTest - Step 29: Closing browser after completing checkout
+[2025-09-08 00:16:04] INFO  tests.CategoryAndCheckoutTest - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-08 00:16:09] INFO  tests.CategoryAndCheckoutTest - Step 2: Navigating to home page
+[2025-09-08 00:16:11] INFO  tests.CategoryAndCheckoutTest - Step 3: Clicking on Computers
+[2025-09-08 00:16:15] INFO  tests.CategoryAndCheckoutTest - Step 4: Navigating to home page
+[2025-09-08 00:16:15] INFO  tests.CategoryAndCheckoutTest - Step 5: Clicking on Electronics
+[2025-09-08 00:16:18] INFO  tests.CategoryAndCheckoutTest - Step 6: Navigating to home page
+[2025-09-08 00:16:19] INFO  tests.CategoryAndCheckoutTest - Step 7: Clicking on Apparel
+[2025-09-08 00:16:22] INFO  tests.CategoryAndCheckoutTest - Step 8: Navigating to home page
+[2025-09-08 00:16:23] INFO  tests.CategoryAndCheckoutTest - Step 9: Clicking on Digital downloads
+[2025-09-08 00:16:24] INFO  tests.CategoryAndCheckoutTest - Step 10: Navigating to home page
+[2025-09-08 00:16:25] INFO  tests.CategoryAndCheckoutTest - Step 11: Clicking on Books
+[2025-09-08 00:16:27] INFO  tests.CategoryAndCheckoutTest - Step 12: Navigating to home page
+[2025-09-08 00:16:28] INFO  tests.CategoryAndCheckoutTest - Step 13: Clicking on Jewelry
+[2025-09-08 00:16:31] INFO  tests.CategoryAndCheckoutTest - Step 14: Navigating to home page
+[2025-09-08 00:16:32] INFO  tests.CategoryAndCheckoutTest - Step 15: Clicking on Gift Cards
+[2025-09-08 00:16:34] INFO  tests.CategoryAndCheckoutTest - Step 16: Navigating to home page
+[2025-09-08 00:16:35] INFO  tests.CategoryAndCheckoutTest - Step 17: Opening Shopping Cart
+[2025-09-08 00:16:36] INFO  tests.CategoryAndCheckoutTest - Step 18: Accepting Terms of Service
+[2025-09-08 00:16:36] INFO  tests.CategoryAndCheckoutTest - Step 19: Clicking Checkout
+[2025-09-08 00:16:38] INFO  tests.CategoryAndCheckoutTest - Step 20: Choosing Guest Checkout
+[2025-09-08 00:16:39] INFO  tests.CategoryAndCheckoutTest - Step 21: Filling Billing Address
+[2025-09-08 00:16:41] INFO  tests.CategoryAndCheckoutTest - Step 22: Clicking Next on Billing Address
+[2025-09-08 00:16:41] INFO  tests.CategoryAndCheckoutTest - Step 23: Selecting Shipping Method
+[2025-09-08 00:16:41] INFO  tests.CategoryAndCheckoutTest - Step 24: Selecting Payment Method
+[2025-09-08 00:16:42] INFO  tests.CategoryAndCheckoutTest - Step 25: Filling Payment Information
+[2025-09-08 00:16:43] INFO  tests.CategoryAndCheckoutTest - Step 26: Confirming Order
+[2025-09-08 00:16:43] INFO  tests.CategoryAndCheckoutTest - Step 27: Verifying Order Confirmation
+[2025-09-08 00:16:45] INFO  tests.CategoryAndCheckoutTest - Step 28: Checkout completed successfully
+[2025-09-08 00:16:45] INFO  tests.CategoryAndCheckoutTest - Step 29: Closing browser after completing checkout
+[2025-09-08 09:03:49] INFO  tests.CategoryAndCheckoutTest - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-08 09:03:56] INFO  tests.CategoryAndCheckoutTest - Step 2: Navigating to home page
+[2025-09-08 09:03:58] INFO  tests.CategoryAndCheckoutTest - Step 3: Clicking on Computers
+[2025-09-08 09:04:04] INFO  tests.CategoryAndCheckoutTest - Step 4: Navigating to home page
+[2025-09-08 09:04:05] INFO  tests.CategoryAndCheckoutTest - Step 5: Clicking on Electronics
+[2025-09-08 09:04:08] INFO  tests.CategoryAndCheckoutTest - Step 6: Navigating to home page
+[2025-09-08 09:04:09] INFO  tests.CategoryAndCheckoutTest - Step 7: Clicking on Apparel
+[2025-09-08 09:04:13] INFO  tests.CategoryAndCheckoutTest - Step 8: Navigating to home page
+[2025-09-08 09:04:14] INFO  tests.CategoryAndCheckoutTest - Step 9: Clicking on Digital downloads
+[2025-09-08 09:04:16] INFO  tests.CategoryAndCheckoutTest - Step 10: Navigating to home page
+[2025-09-08 09:04:17] INFO  tests.CategoryAndCheckoutTest - Step 11: Clicking on Books
+[2025-09-08 09:04:19] INFO  tests.CategoryAndCheckoutTest - Step 12: Navigating to home page
+[2025-09-08 09:04:20] INFO  tests.CategoryAndCheckoutTest - Step 13: Clicking on Jewelry
+[2025-09-08 09:04:25] INFO  tests.CategoryAndCheckoutTest - Step 14: Navigating to home page
+[2025-09-08 09:04:25] INFO  tests.CategoryAndCheckoutTest - Step 15: Clicking on Gift Cards
+[2025-09-08 09:04:29] INFO  tests.CategoryAndCheckoutTest - Step 16: Navigating to home page
+[2025-09-08 09:04:30] INFO  tests.CategoryAndCheckoutTest - Step 17: Opening Shopping Cart
+[2025-09-08 09:04:31] INFO  tests.CategoryAndCheckoutTest - Step 18: Accepting Terms of Service
+[2025-09-08 09:04:31] INFO  tests.CategoryAndCheckoutTest - Step 19: Clicking Checkout
+[2025-09-08 09:04:33] INFO  tests.CategoryAndCheckoutTest - Step 20: Choosing Guest Checkout
+[2025-09-08 09:04:34] INFO  tests.CategoryAndCheckoutTest - Step 21: Filling Billing Address
+[2025-09-08 09:04:36] INFO  tests.CategoryAndCheckoutTest - Step 22: Clicking Next on Billing Address
+[2025-09-08 09:04:37] INFO  tests.CategoryAndCheckoutTest - Step 23: Selecting Shipping Method
+[2025-09-08 09:04:37] INFO  tests.CategoryAndCheckoutTest - Step 24: Selecting Payment Method
+[2025-09-08 09:04:38] INFO  tests.CategoryAndCheckoutTest - Step 25: Filling Payment Information
+[2025-09-08 09:04:39] INFO  tests.CategoryAndCheckoutTest - Step 26: Confirming Order
+[2025-09-08 09:04:40] INFO  tests.CategoryAndCheckoutTest - Step 27: Verifying Order Confirmation
+[2025-09-08 09:04:41] INFO  tests.CategoryAndCheckoutTest - Step 28: Checkout completed successfully
+[2025-09-08 09:04:41] INFO  tests.CategoryAndCheckoutTest - Step 29: Closing browser after completing checkout
+[2025-09-08 10:47:28] INFO  tests.CategoryAndCheckoutTest - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-08 10:47:30] INFO  tests.CategoryAndCheckoutTest - Step 2: Navigating to home page
+[2025-09-08 10:47:37] INFO  tests.CategoryAndCheckoutTest - Step 3: Clicking on Computers
+[2025-09-08 10:47:52] INFO  tests.CategoryAndCheckoutTest - Step 4: Navigating to home page
+[2025-09-08 10:47:54] INFO  tests.CategoryAndCheckoutTest - Step 5: Clicking on Electronics
+[2025-09-08 10:48:02] INFO  tests.CategoryAndCheckoutTest - Step 6: Navigating to home page
+[2025-09-08 10:48:03] INFO  tests.CategoryAndCheckoutTest - Step 7: Clicking on Apparel
+[2025-09-08 10:48:13] INFO  tests.CategoryAndCheckoutTest - Step 8: Navigating to home page
+[2025-09-08 10:48:14] INFO  tests.CategoryAndCheckoutTest - Step 9: Clicking on Digital downloads
+[2025-09-08 10:48:18] INFO  tests.CategoryAndCheckoutTest - Step 10: Navigating to home page
+[2025-09-08 10:48:19] INFO  tests.CategoryAndCheckoutTest - Step 11: Clicking on Books
+[2025-09-08 10:48:22] INFO  tests.CategoryAndCheckoutTest - Step 12: Navigating to home page
+[2025-09-08 10:48:23] INFO  tests.CategoryAndCheckoutTest - Step 13: Clicking on Jewelry
+[2025-09-08 10:48:25] INFO  tests.CategoryAndCheckoutTest - Step 14: Navigating to home page
+[2025-09-08 10:48:27] INFO  tests.CategoryAndCheckoutTest - Step 15: Clicking on Gift Cards
+[2025-09-08 10:48:30] INFO  tests.CategoryAndCheckoutTest - Step 16: Navigating to home page
+[2025-09-08 10:48:30] INFO  tests.CategoryAndCheckoutTest - Step 17: Opening Shopping Cart
+[2025-09-08 10:48:33] INFO  tests.CategoryAndCheckoutTest - Step 18: Accepting Terms of Service
+[2025-09-08 10:48:33] INFO  tests.CategoryAndCheckoutTest - Step 19: Clicking Checkout
+[2025-09-08 10:48:34] INFO  tests.CategoryAndCheckoutTest - Step 20: Choosing Guest Checkout
+[2025-09-08 10:48:36] INFO  tests.CategoryAndCheckoutTest - Step 21: Filling Billing Address
+[2025-09-08 10:48:38] INFO  tests.CategoryAndCheckoutTest - Step 22: Clicking Next on Billing Address
+[2025-09-08 10:48:38] INFO  tests.CategoryAndCheckoutTest - Step 23: Selecting Shipping Method
+[2025-09-08 10:48:39] INFO  tests.CategoryAndCheckoutTest - Step 24: Selecting Payment Method
+[2025-09-08 10:48:40] INFO  tests.CategoryAndCheckoutTest - Step 25: Filling Payment Information
+[2025-09-08 10:48:42] INFO  tests.CategoryAndCheckoutTest - Step 26: Confirming Order
+[2025-09-08 10:48:43] INFO  tests.CategoryAndCheckoutTest - Step 27: Verifying Order Confirmation
+[2025-09-08 10:48:44] INFO  tests.CategoryAndCheckoutTest - Step 28: Checkout completed successfully
+[2025-09-08 10:48:44] INFO  tests.CategoryAndCheckoutTest - Step 29: Closing browser after completing checkout
+[2025-09-08 14:40:17] INFO  tests.RegistrationLogin - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-08 14:40:19] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-09-08 14:40:25] INFO  tests.RegistrationLogin - Step 3: Validating Registration Success
+[2025-09-08 14:40:48] INFO  tests.RegistrationLogin - Step 4: Logout successful
+[2025-09-08 14:40:49] INFO  tests.RegistrationLogin - Step 5: Navigating to Login Page
+[2025-09-08 14:40:52] INFO  tests.RegistrationLogin - Step 6: Login successful for user: john97@gmail.com
+[2025-09-08 14:40:54] INFO  tests.RegistrationLogin - Step 7: Logout successful
+[2025-09-08 14:40:55] INFO  tests.RegistrationLogin - Step 8: Closing browser
+[2025-09-08 14:40:56] INFO  tests.CategoryAndCheckoutTest - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-08 14:40:57] INFO  tests.CategoryAndCheckoutTest - Step 2: Navigating to home page
+[2025-09-08 14:40:58] INFO  tests.CategoryAndCheckoutTest - Step 3: Clicking on Computers
+[2025-09-08 14:42:23] INFO  tests.CategoryAndCheckoutTest - Step 4: Navigating to home page
+[2025-09-08 14:42:24] INFO  tests.CategoryAndCheckoutTest - Step 5: Clicking on Electronics
+[2025-09-08 15:12:15] INFO  tests.RegistrationLogin - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-08 15:12:17] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-09-08 15:12:36] INFO  tests.RegistrationLogin - Step 3: Validating Registration Success
+[2025-09-08 15:14:47] INFO  tests.RegistrationLogin - Step 4: Logout successful
+[2025-09-08 15:14:50] INFO  tests.RegistrationLogin - Step 5: Navigating to Login Page
+[2025-09-08 15:14:53] INFO  tests.RegistrationLogin - Step 6: Login successful for user: john97@gmail.com
+[2025-09-08 15:14:55] INFO  tests.RegistrationLogin - Step 7: Logout successful
+[2025-09-08 15:14:56] INFO  tests.RegistrationLogin - Step 8: Closing browser
+[2025-09-08 15:14:57] INFO  tests.CategoryAndCheckoutTest - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-08 15:14:57] INFO  tests.CategoryAndCheckoutTest - Step 2: Navigating to home page
+[2025-09-08 15:15:26] INFO  tests.CategoryAndCheckoutTest - Step 3: Clicking on Computers
+[2025-09-08 15:16:01] INFO  tests.CategoryAndCheckoutTest - Step 4: Navigating to home page
+[2025-09-08 15:16:09] INFO  tests.CategoryAndCheckoutTest - Step 5: Clicking on Electronics
+[2025-09-08 15:16:38] INFO  tests.CategoryAndCheckoutTest - Step 6: Navigating to home page
+[2025-09-08 15:16:39] INFO  tests.CategoryAndCheckoutTest - Step 7: Clicking on Apparel
+[2025-09-08 15:17:21] INFO  tests.CategoryAndCheckoutTest - Step 8: Navigating to home page
+[2025-09-08 15:17:23] INFO  tests.CategoryAndCheckoutTest - Step 9: Clicking on Digital downloads
+[2025-09-08 15:17:55] INFO  tests.CategoryAndCheckoutTest - Step 10: Navigating to home page
+[2025-09-08 15:17:57] INFO  tests.CategoryAndCheckoutTest - Step 11: Clicking on Books
+[2025-09-08 15:21:14] INFO  tests.CategoryAndCheckoutTest - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-08 15:21:16] INFO  tests.CategoryAndCheckoutTest - Step 2: Navigating to home page
+[2025-09-08 15:21:18] INFO  tests.CategoryAndCheckoutTest - Step 3: Clicking on Computers
+[2025-09-08 15:23:03] INFO  tests.CategoryAndCheckoutTest - Step 4: Navigating to home page
+[2025-09-08 15:23:13] INFO  tests.CategoryAndCheckoutTest - Step 1: Launching browser and setting base URL: https://demo.nopcommerce.com
+[2025-09-08 15:23:14] INFO  tests.CategoryAndCheckoutTest - Step 2: Navigating to home page
+[2025-09-08 15:23:16] INFO  tests.CategoryAndCheckoutTest - Step 3: Clicking on Computers
+[2025-09-08 15:23:20] INFO  tests.CategoryAndCheckoutTest - Step 4: Navigating to home page
+[2025-09-08 15:23:21] INFO  tests.CategoryAndCheckoutTest - Step 5: Clicking on Electronics
+[2025-09-08 15:23:25] INFO  tests.CategoryAndCheckoutTest - Step 6: Navigating to home page
+[2025-09-08 15:23:26] INFO  tests.CategoryAndCheckoutTest - Step 7: Clicking on Apparel
+[2025-09-08 15:23:29] INFO  tests.CategoryAndCheckoutTest - Step 8: Navigating to home page
+[2025-09-08 15:23:30] INFO  tests.CategoryAndCheckoutTest - Step 9: Clicking on Digital downloads
+[2025-09-08 15:23:32] INFO  tests.CategoryAndCheckoutTest - Step 10: Navigating to home page
+[2025-09-08 15:23:33] INFO  tests.CategoryAndCheckoutTest - Step 11: Clicking on Books
+[2025-09-08 15:23:37] INFO  tests.CategoryAndCheckoutTest - Step 12: Navigating to home page
+[2025-09-08 15:23:38] INFO  tests.CategoryAndCheckoutTest - Step 13: Clicking on Jewelry
+[2025-09-08 15:23:42] INFO  tests.CategoryAndCheckoutTest - Step 14: Navigating to home page
+[2025-09-08 15:23:44] INFO  tests.CategoryAndCheckoutTest - Step 15: Clicking on Gift Cards
+[2025-09-08 15:23:51] INFO  tests.CategoryAndCheckoutTest - Step 16: Navigating to home page
+[2025-09-08 15:23:53] INFO  tests.CategoryAndCheckoutTest - Step 17: Opening Shopping Cart
+[2025-09-08 15:23:55] INFO  tests.CategoryAndCheckoutTest - Step 18: Accepting Terms of Service
+[2025-09-08 15:23:55] INFO  tests.CategoryAndCheckoutTest - Step 19: Clicking Checkout
+[2025-09-08 15:23:55] INFO  tests.CategoryAndCheckoutTest - Step 20: Choosing Guest Checkout
+[2025-09-08 15:23:58] INFO  tests.CategoryAndCheckoutTest - Step 21: Filling Billing Address
+[2025-09-08 15:24:01] INFO  tests.CategoryAndCheckoutTest - Step 22: Clicking Next on Billing Address
+[2025-09-08 15:24:01] INFO  tests.CategoryAndCheckoutTest - Step 23: Selecting Shipping Method
+[2025-09-08 15:24:02] INFO  tests.CategoryAndCheckoutTest - Step 24: Selecting Payment Method
+[2025-09-08 15:24:03] INFO  tests.CategoryAndCheckoutTest - Step 25: Filling Payment Information
+[2025-09-08 15:24:04] INFO  tests.CategoryAndCheckoutTest - Step 26: Confirming Order
+[2025-09-08 15:24:05] INFO  tests.CategoryAndCheckoutTest - Step 27: Verifying Order Confirmation
+[2025-09-08 15:24:07] INFO  tests.CategoryAndCheckoutTest - Step 28: Checkout completed successfully
+[2025-09-08 15:24:07] INFO  tests.CategoryAndCheckoutTest - Step 29: Closing browser after completing checkout

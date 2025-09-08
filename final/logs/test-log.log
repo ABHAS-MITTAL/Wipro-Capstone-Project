@@ -1,0 +1,63 @@
+[2025-08-30 10:14:41] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-08-30 10:14:48] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-08-30 10:14:50] INFO  tests.RegistrationLogin - Step 3: Selecting gender: Male
+[2025-08-30 10:14:50] INFO  tests.RegistrationLogin - Step 4: Entering First Name: John
+[2025-08-30 10:14:50] INFO  tests.RegistrationLogin - Step 5: Entering Last Name: Doe
+[2025-08-30 10:14:50] INFO  tests.RegistrationLogin - Step 6: Entering Email: john.doe1@gmail.com
+[2025-08-30 10:14:50] INFO  tests.RegistrationLogin - Step 7: Entering Company: AcmeCorp
+[2025-08-30 10:14:50] INFO  tests.RegistrationLogin - Step 8: Setting Newsletter Subscription: Yes
+[2025-08-30 10:14:50] INFO  tests.RegistrationLogin - Step 9: Entering Password
+[2025-08-30 10:14:51] INFO  tests.RegistrationLogin - Step 10: Confirming Password
+[2025-08-30 10:14:51] INFO  tests.RegistrationLogin - Step 11: Clicking Register Button
+[2025-08-30 10:14:52] INFO  tests.RegistrationLogin - Step 12: Validating Registration Success Message
+[2025-08-30 10:15:03] INFO  tests.RegistrationLogin - Step 13: Closing Browser
+[2025-08-30 10:15:03] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-08-30 10:15:05] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-08-30 10:15:06] INFO  tests.RegistrationLogin - Step 3: Selecting gender: Female
+[2025-08-30 10:15:07] INFO  tests.RegistrationLogin - Step 4: Entering First Name: Jane
+[2025-08-30 10:15:07] INFO  tests.RegistrationLogin - Step 5: Entering Last Name: Smith
+[2025-08-30 10:15:07] INFO  tests.RegistrationLogin - Step 6: Entering Email: jane.smith2@gmail.com
+[2025-08-30 10:15:07] INFO  tests.RegistrationLogin - Step 7: Entering Company: WidgetInc
+[2025-08-30 10:15:07] INFO  tests.RegistrationLogin - Step 8: Setting Newsletter Subscription: No
+[2025-08-30 10:15:07] INFO  tests.RegistrationLogin - Step 9: Entering Password
+[2025-08-30 10:15:07] INFO  tests.RegistrationLogin - Step 10: Confirming Password
+[2025-08-30 10:15:08] INFO  tests.RegistrationLogin - Step 11: Clicking Register Button
+[2025-08-30 10:15:08] INFO  tests.RegistrationLogin - Step 12: Validating Registration Success Message
+[2025-08-30 10:15:18] INFO  tests.RegistrationLogin - Step 13: Closing Browser
+[2025-08-30 10:15:19] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-08-30 10:15:20] INFO  tests.RegistrationLogin - Step 2: Navigating to Registration Page
+[2025-08-30 10:15:22] INFO  tests.RegistrationLogin - Step 3: Selecting gender: Male
+[2025-08-30 10:15:22] INFO  tests.RegistrationLogin - Step 4: Entering First Name: Raj
+[2025-08-30 10:15:22] INFO  tests.RegistrationLogin - Step 5: Entering Last Name: Kumar
+[2025-08-30 10:15:22] INFO  tests.RegistrationLogin - Step 6: Entering Email: raj.kumar3@gmail.com
+[2025-08-30 10:15:22] INFO  tests.RegistrationLogin - Step 7: Entering Company: Infosys
+[2025-08-30 10:15:23] INFO  tests.RegistrationLogin - Step 8: Setting Newsletter Subscription: Yes
+[2025-08-30 10:15:23] INFO  tests.RegistrationLogin - Step 9: Entering Password
+[2025-08-30 10:15:23] INFO  tests.RegistrationLogin - Step 10: Confirming Password
+[2025-08-30 10:15:23] INFO  tests.RegistrationLogin - Step 11: Clicking Register Button
+[2025-08-30 10:15:24] INFO  tests.RegistrationLogin - Step 12: Validating Registration Success Message
+[2025-08-30 10:15:35] INFO  tests.RegistrationLogin - Step 13: Closing Browser
+[2025-08-30 10:15:35] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-08-30 10:15:37] INFO  tests.RegistrationLogin - Step 2: Navigating to Login Page
+[2025-08-30 10:15:38] INFO  tests.RegistrationLogin - Step 3: Entering Email: john.doe1@gmail.com
+[2025-08-30 10:15:38] INFO  tests.RegistrationLogin - Step 4: Entering Password
+[2025-08-30 10:15:38] INFO  tests.RegistrationLogin - Step 5: Clicking Login Button
+[2025-08-30 10:15:38] INFO  tests.RegistrationLogin - Step 6: Validating Login Success
+[2025-08-30 10:15:41] INFO  tests.RegistrationLogin - Step 7:  Login successful for user: john.doe1@gmail.com
+[2025-08-30 10:15:41] INFO  tests.RegistrationLogin - Step 8: Closing Browser
+[2025-08-30 10:15:41] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-08-30 10:15:42] INFO  tests.RegistrationLogin - Step 2: Navigating to Login Page
+[2025-08-30 10:15:44] INFO  tests.RegistrationLogin - Step 3: Entering Email: jane.smith2@gmail.com
+[2025-08-30 10:15:44] INFO  tests.RegistrationLogin - Step 4: Entering Password
+[2025-08-30 10:15:44] INFO  tests.RegistrationLogin - Step 5: Clicking Login Button
+[2025-08-30 10:15:46] INFO  tests.RegistrationLogin - Step 6: Validating Login Success
+[2025-08-30 10:15:46] INFO  tests.RegistrationLogin - Step 7:  Login successful for user: jane.smith2@gmail.com
+[2025-08-30 10:15:46] INFO  tests.RegistrationLogin - Step 8: Closing Browser
+[2025-08-30 10:15:46] INFO  tests.RegistrationLogin - Step 1: Starting browser
+[2025-08-30 10:15:48] INFO  tests.RegistrationLogin - Step 2: Navigating to Login Page
+[2025-08-30 10:15:49] INFO  tests.RegistrationLogin - Step 3: Entering Email: raj.kumar3@gmail.com
+[2025-08-30 10:15:50] INFO  tests.RegistrationLogin - Step 4: Entering Password
+[2025-08-30 10:15:50] INFO  tests.RegistrationLogin - Step 5: Clicking Login Button
+[2025-08-30 10:15:52] INFO  tests.RegistrationLogin - Step 6: Validating Login Success
+[2025-08-30 10:15:52] INFO  tests.RegistrationLogin - Step 7:  Login successful for user: raj.kumar3@gmail.com
+[2025-08-30 10:15:52] INFO  tests.RegistrationLogin - Step 8: Closing Browser
